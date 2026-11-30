@@ -1,6 +1,6 @@
 {
   "ticker": "RIO",
-  "fetchedAt": "2026-11-23T18:34:06.375439Z",
+  "fetchedAt": "2026-11-30T19:35:37.417119Z",
   "people": [
     {
       "qid": "Q23416859",
@@ -10,7 +10,7 @@
       "career": {
         "qid": "Q23416859",
         "name": "Jean-S\u00e9bastien Jacques",
-        "dateOfBirth": "1971-01-01",
+        "dateOfBirth": "1971-10-01",
         "birthPlace": "France",
         "image": null,
         "occupations": [
@@ -71,8 +71,8 @@
         "birthPlace": "Cape Town",
         "image": null,
         "occupations": [
-          "manager",
-          "entrepreneur"
+          "entrepreneur",
+          "manager"
         ],
         "education": [
           "Stellenbosch University"
@@ -116,15 +116,15 @@
         "birthPlace": "London",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Auckland%20Geddes.png",
         "occupations": [
-          "diplomat",
           "anatomist",
-          "politician",
+          "diplomat",
           "physician",
+          "politician",
           "military officer"
         ],
         "education": [
-          "University of Edinburgh",
-          "George Watson's College"
+          "George Watson's College",
+          "University of Edinburgh"
         ],
         "employers": [
           {
