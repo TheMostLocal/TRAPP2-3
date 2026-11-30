@@ -1,23 +1,28 @@
 {
   "qid": "Q6165504",
   "name": "Javier Ferr\u00e1n",
-  "dateOfBirth": "1956-01-01",
+  "dateOfBirth": "1956-08-01",
   "birthPlace": null,
   "image": null,
   "occupations": [
     "businessperson"
   ],
   "education": [
-    "ESADE Business School",
-    "University of Miami",
     "ESADE",
-    "University of Barcelona"
+    "University of Barcelona",
+    "ESADE Business School",
+    "University of Miami"
   ],
   "employers": [
     {
       "company": "Bacardi",
       "start": null,
       "end": null
+    },
+    {
+      "company": "Lion Capital LLP",
+      "start": null,
+      "end": "2019-01-01"
     },
     {
       "company": "Desigual",
@@ -33,11 +38,6 @@
       "company": "Diageo",
       "start": "2016-01-01",
       "end": null
-    },
-    {
-      "company": "Lion Capital LLP",
-      "start": null,
-      "end": "2019-01-01"
     }
   ],
   "positions": [],
