@@ -1,6 +1,6 @@
 {
   "ticker": "FNMA",
-  "fetchedAt": "2026-11-23T15:03:04.196934Z",
+  "fetchedAt": "2026-11-30T15:53:36.298278Z",
   "people": [
     {
       "qid": "Q18085292",
@@ -18,34 +18,19 @@
           "entrepreneur"
         ],
         "education": [
-          "Cornell University",
-          "New York University School of Law"
+          "New York University School of Law",
+          "Cornell University"
         ],
         "employers": [
-          {
-            "company": "Bank of America",
-            "start": "2004-01-01",
-            "end": "2009-01-01"
-          },
-          {
-            "company": "Credit Suisse",
-            "start": "2000-01-01",
-            "end": "2001-01-01"
-          },
           {
             "company": "Deutsche Bank",
             "start": "2002-01-01",
             "end": "2004-01-01"
           },
           {
-            "company": "Silicon Valley Bridge Bank",
-            "start": "2023-03-13",
-            "end": null
-          },
-          {
-            "company": "Donaldson, Lufkin & Jenrette",
-            "start": "1996-01-01",
-            "end": "2000-01-01"
+            "company": "Bank of America",
+            "start": "2004-01-01",
+            "end": "2009-01-01"
           },
           {
             "company": "Fannie Mae",
@@ -61,27 +46,24 @@
             "company": "Fannie Mae",
             "start": "2012-01-01",
             "end": "2018-01-01"
-          }
-        ],
-        "positions": [
+          },
           {
-            "title": "chief executive officer",
-            "company": null,
+            "company": "Silicon Valley Bridge Bank",
             "start": "2023-03-13",
             "end": null
           },
           {
-            "title": "company secretary",
-            "company": null,
-            "start": "2009-01-01",
-            "end": "2010-01-01"
+            "company": "Donaldson, Lufkin & Jenrette",
+            "start": "1996-01-01",
+            "end": "2000-01-01"
           },
           {
-            "title": "chairperson",
-            "company": null,
-            "start": "2012-01-01",
-            "end": "2018-01-01"
-          },
+            "company": "Credit Suisse",
+            "start": "2000-01-01",
+            "end": "2001-01-01"
+          }
+        ],
+        "positions": [
           {
             "title": "board of directors member",
             "company": null,
@@ -96,6 +78,24 @@
           },
           {
             "title": "chief executive officer",
+            "company": null,
+            "start": "2012-01-01",
+            "end": "2018-01-01"
+          },
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2023-03-13",
+            "end": null
+          },
+          {
+            "title": "company secretary",
+            "company": null,
+            "start": "2009-01-01",
+            "end": "2010-01-01"
+          },
+          {
+            "title": "chairperson",
             "company": null,
             "start": "2012-01-01",
             "end": "2018-01-01"
@@ -170,12 +170,12 @@
         "birthPlace": "Sheffield",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Simon%20Johnson%2C%202024%20Nobel%20Prize%20Laureate%20in%20Economics%204%20%28cropped%29.jpg",
         "occupations": [
-          "university teacher",
-          "economist"
+          "economist",
+          "university teacher"
         ],
         "education": [
-          "University of Manchester",
           "Massachusetts Institute of Technology",
+          "University of Manchester",
           "University of Oxford"
         ],
         "employers": [
@@ -218,9 +218,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheila%20Bair%20-%20PopTech%202012%20%28cropped%29.jpg",
         "occupations": [
           "university teacher",
-          "businessperson",
           "economist",
           "politician",
+          "businessperson",
           "lawyer"
         ],
         "education": [
@@ -264,9 +264,9 @@
         "image": null,
         "occupations": [],
         "education": [
+          "Stanford Graduate School of Business",
           "University of California, Los Angeles",
-          "Harvard Medical School",
-          "Stanford Graduate School of Business"
+          "Harvard Medical School"
         ],
         "employers": [],
         "positions": []
@@ -284,13 +284,13 @@
         "birthPlace": "Murcia",
         "image": null,
         "occupations": [
-          "businessperson",
-          "adjunct professor"
+          "adjunct professor",
+          "businessperson"
         ],
         "education": [
           "College of Europe",
-          "London School of Economics and Political Science",
-          "Yale University"
+          "Yale University",
+          "London School of Economics and Political Science"
         ],
         "employers": [],
         "positions": []
@@ -334,8 +334,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
           "John F. Kennedy School of Government",
+          "Stanford University",
           "University of Oxford"
         ],
         "employers": [],
@@ -426,6 +426,11 @@
         ],
         "employers": [
           {
+            "company": "Leidos",
+            "start": "2007-01-01",
+            "end": "2013-01-01"
+          },
+          {
             "company": "Defense Advanced Research Projects Agency",
             "start": null,
             "end": null
@@ -434,11 +439,6 @@
             "company": "University of Minnesota",
             "start": null,
             "end": null
-          },
-          {
-            "company": "Leidos",
-            "start": "2007-01-01",
-            "end": "2013-01-01"
           }
         ],
         "positions": []
@@ -476,9 +476,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "law professor",
           "university teacher",
-          "jurist"
+          "jurist",
+          "law professor"
         ],
         "education": [],
         "employers": [],

@@ -1,6 +1,6 @@
 {
   "ticker": "ADV",
-  "fetchedAt": "2026-11-23T15:03:04.182251Z",
+  "fetchedAt": "2026-11-30T15:53:36.282646Z",
   "people": [
     {
       "qid": "Q18207172",
@@ -23,11 +23,6 @@
         ],
         "employers": [
           {
-            "company": "AMD",
-            "start": "2012-01-01",
-            "end": null
-          },
-          {
             "company": "Freescale Semiconductor",
             "start": "2007-06-01",
             "end": null
@@ -35,6 +30,11 @@
           {
             "company": "Texas Instruments",
             "start": "1994-01-01",
+            "end": null
+          },
+          {
+            "company": "AMD",
+            "start": "2012-01-01",
             "end": null
           },
           {
@@ -80,11 +80,6 @@
         ],
         "employers": [
           {
-            "company": "AMD",
-            "start": "2012-01-01",
-            "end": null
-          },
-          {
             "company": "Freescale Semiconductor",
             "start": "2007-06-01",
             "end": null
@@ -92,6 +87,11 @@
           {
             "company": "Texas Instruments",
             "start": "1994-01-01",
+            "end": null
+          },
+          {
+            "company": "AMD",
+            "start": "2012-01-01",
             "end": null
           },
           {
@@ -164,7 +164,7 @@
       "career": {
         "qid": "Q16057962",
         "name": "Abhi Talwalkar",
-        "dateOfBirth": "1964-01-01",
+        "dateOfBirth": "1964-03-10",
         "birthPlace": "Pune",
         "image": null,
         "occupations": [
