@@ -2,11 +2,11 @@
   "qid": "Q9079904",
   "name": "Steve Jurvetson",
   "dateOfBirth": "1967-03-01",
-  "birthPlace": null,
+  "birthPlace": "Arizona",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jurvetson%202025.jpg",
   "occupations": [
-    "business executive",
     "philanthropist",
+    "business executive",
     "businessperson"
   ],
   "education": [

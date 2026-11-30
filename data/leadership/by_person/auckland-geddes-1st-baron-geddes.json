@@ -5,15 +5,15 @@
   "birthPlace": "London",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Auckland%20Geddes.png",
   "occupations": [
-    "diplomat",
     "anatomist",
-    "politician",
+    "diplomat",
     "physician",
+    "politician",
     "military officer"
   ],
   "education": [
-    "University of Edinburgh",
-    "George Watson's College"
+    "George Watson's College",
+    "University of Edinburgh"
   ],
   "employers": [
     {
