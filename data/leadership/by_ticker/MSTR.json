@@ -1,6 +1,6 @@
 {
   "ticker": "MSTR",
-  "fetchedAt": "2026-11-23T16:10:53.021596Z",
+  "fetchedAt": "2026-11-30T17:06:00.523049Z",
   "people": [
     {
       "qid": "Q6831501",
@@ -14,12 +14,12 @@
         "birthPlace": "Lincoln",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Saylor%202022.png",
         "occupations": [
-          "philanthropist",
+          "inventor",
           "executive chairperson",
           "author",
-          "computer scientist",
-          "inventor",
+          "philanthropist",
           "businessperson",
+          "computer scientist",
           "entrepreneur"
         ],
         "education": [
@@ -67,12 +67,12 @@
         "birthPlace": "Lincoln",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Saylor%202022.png",
         "occupations": [
-          "philanthropist",
+          "inventor",
           "executive chairperson",
           "author",
-          "computer scientist",
-          "inventor",
+          "philanthropist",
           "businessperson",
+          "computer scientist",
           "entrepreneur"
         ],
         "education": [
