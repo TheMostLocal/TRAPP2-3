@@ -1,23 +1,32 @@
 {
   "ticker": "BIRK",
-  "qid": "Q8008568",
-  "fetchedAt": "2026-10-04T18:42:00.347605Z",
+  "qid": "Q648458",
+  "fetchedAt": "2026-12-01T20:14:14.985478Z",
   "source": "wikidata",
-  "name": "William Ellis School",
-  "description": "school in Camden, UK",
-  "website": "http://www.williamellis.camden.sch.uk/",
-  "isin": null,
-  "inception": "1862-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [
+  "name": "Birkenstock",
+  "description": "German shoe manufacturer",
+  "website": "https://www.birkenstock.com/",
+  "isin": "JE00BS44BN30",
+  "inception": "1774-01-01",
+  "employees": 5500,
+  "industry": "footwear industry",
+  "headquarters": "Neustadt (Wied)",
+  "executives": [
     {
-      "name": "William Ellis"
+      "name": "Oliver Reichert",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Karl Birkenstock",
+      "role": "Chief Executive Officer"
     }
   ],
-  "products": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "footwear"
+    }
+  ],
   "countries": []
 }

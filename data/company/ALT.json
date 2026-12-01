@@ -1,19 +1,23 @@
 {
   "ticker": "ALT",
-  "qid": "Q12720501",
-  "fetchedAt": "2026-10-04T18:37:37.981722Z",
+  "qid": "Q141732730",
+  "fetchedAt": "2026-12-01T19:59:57.458859Z",
   "source": "wikidata",
-  "name": "Q12720501",
-  "description": null,
-  "website": "https://altursa.ro/",
+  "name": "Altitude Group Plc",
+  "description": "British parent company of AIM Smarter and the AimIQ platform",
+  "website": "https://www.altitudeplc.com/",
   "isin": null,
-  "inception": "1979-01-01",
+  "inception": "2005-01-01",
   "employees": null,
   "industry": null,
-  "headquarters": "Slatina",
+  "headquarters": null,
   "executives": [],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Martin Varley"
+    }
+  ],
   "products": [],
   "countries": []
 }

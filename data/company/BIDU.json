@@ -1,7 +1,7 @@
 {
   "ticker": "BIDU",
   "qid": "Q14772",
-  "fetchedAt": "2026-10-04T18:41:32.515005Z",
+  "fetchedAt": "2026-12-01T20:13:39.052463Z",
   "source": "wikidata",
   "name": "Baidu",
   "description": "Chinese web services company",
@@ -20,10 +20,10 @@
   ],
   "products": [
     {
-      "name": "search engine"
+      "name": "software"
     },
     {
-      "name": "software"
+      "name": "search engine"
     }
   ],
   "countries": []

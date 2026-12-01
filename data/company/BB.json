@@ -1,7 +1,7 @@
 {
   "ticker": "BB",
   "qid": "Q502121",
-  "fetchedAt": "2026-10-04T18:41:21.431999Z",
+  "fetchedAt": "2026-12-01T20:12:04.515717Z",
   "source": "wikidata",
   "name": "BlackBerry",
   "description": "enterprise software and the Internet of things company",
@@ -9,7 +9,7 @@
   "isin": "CA09228F1036",
   "inception": "1984-03-07",
   "employees": 3647,
-  "industry": "Internet of Things",
+  "industry": "information technology",
   "headquarters": "Waterloo",
   "executives": [
     {
@@ -25,13 +25,13 @@
   ],
   "products": [
     {
+      "name": "software"
+    },
+    {
       "name": "telecommunications device"
     },
     {
       "name": "mobile phone"
-    },
-    {
-      "name": "software"
     }
   ],
   "countries": []

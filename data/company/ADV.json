@@ -1,7 +1,7 @@
 {
   "ticker": "ADV",
   "qid": "Q128896",
-  "fetchedAt": "2026-10-04T18:34:39.944947Z",
+  "fetchedAt": "2026-12-01T19:52:36.215015Z",
   "source": "wikidata",
   "name": "AMD",
   "description": "American multinational semiconductor company",
@@ -71,19 +71,19 @@
       "name": "graphics processing unit"
     },
     {
-      "name": "microprocessor"
-    },
-    {
-      "name": "AMD microprocessor"
-    },
-    {
       "name": "computer hardware"
+    },
+    {
+      "name": "frame grabber"
     },
     {
       "name": "chipset"
     },
     {
-      "name": "frame grabber"
+      "name": "AMD microprocessor"
+    },
+    {
+      "name": "microprocessor"
     }
   ],
   "countries": []

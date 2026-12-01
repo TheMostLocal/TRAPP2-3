@@ -1,7 +1,7 @@
 {
   "ticker": "CMA",
   "qid": "Q2867874",
-  "fetchedAt": "2026-10-04T18:48:32.134833Z",
+  "fetchedAt": "2026-12-01T20:31:37.760286Z",
   "source": "wikidata",
   "name": "Canadian Medical Association",
   "description": "association of doctors in Canada",
@@ -45,6 +45,14 @@
       "role": "Chairperson"
     },
     {
+      "name": "George Edgeworth Fenwick",
+      "role": "Chairperson"
+    },
+    {
+      "name": "Gigi Osler",
+      "role": "Chairperson"
+    },
+    {
       "name": "Gustave Gingras",
       "role": "Chairperson"
     },
@@ -69,23 +77,15 @@
       "role": "Chairperson"
     },
     {
-      "name": "George Edgeworth Fenwick",
-      "role": "Chairperson"
-    },
-    {
-      "name": "Gigi Osler",
-      "role": "Chairperson"
-    },
-    {
       "name": "Prince Philip, Duke of Edinburgh",
       "role": "Chairperson"
     },
     {
-      "name": "Charles Tupper",
+      "name": "Thomas George Roddick",
       "role": "Chairperson"
     },
     {
-      "name": "Thomas George Roddick",
+      "name": "Charles Tupper",
       "role": "Chairperson"
     }
   ],

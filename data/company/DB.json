@@ -1,7 +1,7 @@
 {
   "ticker": "DB",
   "qid": "Q9322",
-  "fetchedAt": "2026-10-04T18:50:25.860795Z",
+  "fetchedAt": "2026-12-01T20:36:51.802255Z",
   "source": "wikidata",
   "name": "Deutsche Bahn",
   "description": "German logistics company",
@@ -12,7 +12,24 @@
   "industry": "rail transport",
   "headquarters": "BahnTower",
   "executives": [],
-  "board": [],
+  "board": [
+    {
+      "name": "Bernhard Osburg",
+      "role": "Board Member"
+    },
+    {
+      "name": "Daniela Gerd tom Markotten",
+      "role": "Board Member"
+    },
+    {
+      "name": "Michael Peterson",
+      "role": "Board Member"
+    },
+    {
+      "name": "Martin Seiler",
+      "role": "Board Member"
+    }
+  ],
   "founders": [],
   "products": [
     {
