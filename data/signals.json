@@ -1,27 +1,27 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-02T08:00:05.680338Z",
+  "updatedAt": "2026-12-02T08:10:05.547869Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
-      "raw": 0.06691990419722384,
+      "raw": 0.12959462507705571,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "avg_1m_sector_return": -0.0055,
+        "avg_1m_sector_return": -0.0003,
         "n_sectors": 11,
         "indpro_yoy": 0.0166
       }
     },
     "liquidity": {
-      "raw": -0.3119380411826778,
+      "raw": -0.21470994025125983,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
         "t10y2y": 0.19,
         "hy_spread": 3.6,
         "hy_spread_z": 1.67,
-        "hyg_minus_lqd_1m": -0.0076
+        "hyg_minus_lqd_1m": -0.0018
       }
     },
     "volatility": {
@@ -45,23 +45,23 @@
       }
     },
     "trend": {
-      "raw": 0.30925097881920155,
+      "raw": 0.33564999255675854,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "spy_price": 732.92,
-        "sma50": 756.63,
-        "sma200": 733.6,
-        "pct_above_200dma": -0.0009
+        "spy_price": 739.05,
+        "sma50": 755.94,
+        "sma200": 733.89,
+        "pct_above_200dma": 0.007
       }
     },
     "breadth": {
-      "raw": 0.4545454545454546,
+      "raw": 0.6363636363636365,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "pct_sectors_above_50dma": 0.727,
-        "n_above": 8,
+        "pct_sectors_above_50dma": 0.818,
+        "n_above": 9,
         "n_total": 11
       }
     },
