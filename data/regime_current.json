@@ -5,12 +5,12 @@
   "scores": {
     "macro": 0.067,
     "liquidity": -0.312,
-    "volatility": -0.277,
-    "valuation": -0.204,
+    "volatility": 0.435,
+    "valuation": -0.217,
     "trend": 0.309,
     "breadth": 0.455,
-    "commodity": -0.275,
-    "crypto": -0.751
+    "commodity": -0.174,
+    "crypto": -0.757
   },
   "signal_confidences": {
     "macro": 1.0,
@@ -23,19 +23,19 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0487,
-    "risk_on_melt_up": 0.0019,
-    "inflation_shock": 0.0885,
-    "recession_fear": 0.0532,
-    "risk_off": 0.2663,
-    "neutral": 0.5414
+    "expansion": 0.1276,
+    "risk_on_melt_up": 0.0101,
+    "inflation_shock": 0.057,
+    "recession_fear": 0.0131,
+    "risk_off": 0.1067,
+    "neutral": 0.6855
   },
   "drivers": [
     {
       "signal": "crypto",
-      "score": -0.751,
+      "score": -0.757,
       "confidence": 1.0,
-      "weight": 0.751,
+      "weight": 0.757,
       "direction": "bearish"
     },
     {
@@ -46,11 +46,11 @@
       "direction": "bullish"
     },
     {
-      "signal": "liquidity",
-      "score": -0.312,
+      "signal": "volatility",
+      "score": 0.435,
       "confidence": 1.0,
-      "weight": 0.312,
-      "direction": "bearish"
+      "weight": 0.435,
+      "direction": "bullish"
     }
   ],
   "signal_notes": {
@@ -67,13 +67,13 @@
     },
     "volatility": {
       "vix_level": 21.96,
-      "vix9d_over_vix": 1.0423
+      "vix9d_over_vix": 0.8839
     },
     "valuation": {
-      "spy_pe": 23.36,
-      "earnings_yield": 0.0428,
+      "spy_pe": 23.51,
+      "earnings_yield": 0.0425,
       "real_10y": 0.0086,
-      "fed_model_spread": 0.0342
+      "fed_model_spread": 0.0339
     },
     "trend": {
       "spy_price": 732.92,
@@ -87,19 +87,19 @@
       "n_total": 11
     },
     "commodity": {
-      "copper_60d_return": -0.1442,
-      "oil_60d_return": -0.1109,
-      "gold_oil_ratio": 44.022,
-      "gold_oil_zscore": -0.902,
+      "copper_60d_return": -0.1427,
+      "oil_60d_return": -0.054,
+      "gold_oil_ratio": 41.934,
+      "gold_oil_zscore": -1.051,
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.2233,
-      "btc_pct_from_50dma": -0.1822,
-      "eth_30d_return": -0.2617,
+      "btc_30d_return": -0.2312,
+      "btc_pct_from_50dma": -0.1826,
+      "eth_30d_return": -0.2618,
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-02T00:10:11+00:00",
+  "computed_at": "2026-12-02T04:33:32+00:00",
   "inputs_complete": true
 }
