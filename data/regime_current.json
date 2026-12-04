@@ -5,8 +5,8 @@
   "scores": {
     "macro": 0.169,
     "liquidity": -0.162,
-    "volatility": 0.207,
-    "valuation": -0.207,
+    "volatility": 0.224,
+    "valuation": -0.206,
     "trend": 0.308,
     "breadth": 0.636,
     "commodity": -0.215,
@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.1512,
-    "risk_on_melt_up": 0.0111,
-    "inflation_shock": 0.0477,
-    "recession_fear": 0.0123,
-    "risk_off": 0.1099,
-    "neutral": 0.6678
+    "expansion": 0.1536,
+    "risk_on_melt_up": 0.0115,
+    "inflation_shock": 0.0469,
+    "recession_fear": 0.0119,
+    "risk_off": 0.1075,
+    "neutral": 0.6687
   },
   "drivers": [
     {
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-04T16:40:08+00:00",
+  "computed_at": "2026-12-04T16:55:07+00:00",
   "inputs_complete": true
 }
