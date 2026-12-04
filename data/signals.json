@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-04T00:10:06.844415Z",
+  "updatedAt": "2026-12-04T01:03:46.153921Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
@@ -25,16 +25,16 @@
       }
     },
     "volatility": {
-      "raw": 0.26991158868335097,
+      "raw": 0.2073435799782376,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
         "vix_level": 18.38,
-        "vix9d_over_vix": 0.9663
+        "vix9d_over_vix": 0.9788
       }
     },
     "valuation": {
-      "raw": -0.2274486325243466,
+      "raw": -0.22690792339328886,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
@@ -66,14 +66,14 @@
       }
     },
     "commodity": {
-      "raw": -0.14843688832978727,
+      "raw": -0.21510921518794104,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "copper_60d_return": -0.1316,
-        "oil_60d_return": -0.0435,
-        "gold_oil_ratio": 42.111,
-        "gold_oil_zscore": -1.03,
+        "copper_60d_return": -0.1246,
+        "oil_60d_return": -0.075,
+        "gold_oil_ratio": 44.631,
+        "gold_oil_zscore": -0.832,
         "n_components": 3
       }
     },
