@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T15:57:48.763190Z",
+  "generatedAt": "2026-12-07T17:14:16.025567Z",
   "totalPeople": 145,
   "totalTickers": 44,
-  "lastRangeFilter": "A-G",
-  "thisRunPeople": 66,
-  "thisRunTickers": 85,
+  "lastRangeFilter": "H-M",
+  "thisRunPeople": 29,
+  "thisRunTickers": 56,
   "index": [
     {
       "qid": "Q370191",
@@ -1469,6 +1469,5 @@
       "positionsCount": 1,
       "employersCount": 1
     }
-  ],
-  "prunedAt": "2026-12-07T15:57:48.767596Z"
+  ]
 }
