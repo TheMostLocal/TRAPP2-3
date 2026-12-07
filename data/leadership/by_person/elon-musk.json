@@ -5,34 +5,29 @@
   "birthPlace": "Pretoria",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
   "occupations": [
-    "financier",
+    "technology entrepreneur",
     "philanthropist",
-    "investor",
     "dub actor",
     "programmer",
-    "entrepreneur",
-    "technology entrepreneur",
+    "financier",
+    "investor",
+    "engineer",
     "civil servant",
-    "politician",
-    "engineer"
+    "entrepreneur",
+    "politician"
   ],
   "education": [
-    "Stanford University",
-    "Smith School of Business",
+    "University of Pretoria",
     "Bryanston High School",
     "Waterkloof House Preparatory School",
     "Pretoria Boys High School",
-    "University of Pennsylvania",
     "Queen's University",
     "The Wharton School",
-    "University of Pretoria"
+    "Stanford University",
+    "Smith School of Business",
+    "University of Pennsylvania"
   ],
   "employers": [
-    {
-      "company": "Neuralink",
-      "start": "2016-07-01",
-      "end": null
-    },
     {
       "company": "SolarCity",
       "start": null,
@@ -46,6 +41,11 @@
     {
       "company": "The Boring Company",
       "start": "2016-12-17",
+      "end": null
+    },
+    {
+      "company": "Neuralink",
+      "start": "2016-07-01",
       "end": null
     },
     {

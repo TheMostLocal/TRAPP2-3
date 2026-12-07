@@ -1,7 +1,7 @@
 {
   "qid": "Q132533440",
   "name": "Bret Johnsen",
-  "dateOfBirth": null,
+  "dateOfBirth": "1969-01-01",
   "birthPlace": null,
   "image": null,
   "occupations": [
@@ -10,17 +10,17 @@
   "education": [],
   "employers": [
     {
-      "company": "SpaceX",
-      "start": null,
-      "end": null
-    },
-    {
       "company": "Mindspeed Technologies",
       "start": null,
       "end": null
     },
     {
       "company": "Broadcom",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "SpaceX",
       "start": null,
       "end": null
     }

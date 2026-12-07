@@ -1,6 +1,6 @@
 {
   "ticker": "RYAAY",
-  "fetchedAt": "2026-11-30T19:35:37.417983Z",
+  "fetchedAt": "2026-12-07T20:15:38.046761Z",
   "people": [
     {
       "qid": "Q137910641",
@@ -43,9 +43,9 @@
           "lawyer"
         ],
         "education": [
+          "Harvard Law School",
           "University High School",
-          "University of Washington Michael G. Foster School of Business",
-          "Harvard Law School"
+          "University of Washington Michael G. Foster School of Business"
         ],
         "employers": [
           {
@@ -60,6 +60,68 @@
           }
         ],
         "positions": []
+      }
+    },
+    {
+      "qid": "Q639725",
+      "name": "Tony Ryan",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q639725",
+        "name": "Tony Ryan",
+        "dateOfBirth": "1936-02-02",
+        "birthPlace": "Thurles",
+        "image": null,
+        "occupations": [
+          "businessperson",
+          "entrepreneur"
+        ],
+        "education": [
+          "Northwestern University",
+          "Trinity College, Dublin",
+          "CBS Thurles"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chairperson",
+            "company": null,
+            "start": "1996-01-01",
+            "end": "1998-01-01"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q639725",
+      "name": "Tony Ryan",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q639725",
+        "name": "Tony Ryan",
+        "dateOfBirth": "1936-02-02",
+        "birthPlace": "Thurles",
+        "image": null,
+        "occupations": [
+          "businessperson",
+          "entrepreneur"
+        ],
+        "education": [
+          "Northwestern University",
+          "Trinity College, Dublin",
+          "CBS Thurles"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chairperson",
+            "company": null,
+            "start": "1996-01-01",
+            "end": "1998-01-01"
+          }
+        ]
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "ticker": "SFM",
-  "fetchedAt": "2026-11-30T19:35:37.419663Z",
+  "fetchedAt": "2026-12-07T20:15:38.048408Z",
   "people": [
     {
       "qid": "Q7345875",
@@ -17,9 +17,9 @@
           "businessperson"
         ],
         "education": [
+          "Stanford University",
           "Phillips Exeter Academy",
           "Stanford Graduate School of Business",
-          "Stanford University",
           "Princeton University"
         ],
         "employers": [],
