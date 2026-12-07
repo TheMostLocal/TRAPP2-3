@@ -1,5 +1,42 @@
 {
   "ticker": "ALT",
-  "fetchedAt": "2026-11-30T15:53:36.284838Z",
-  "people": []
+  "fetchedAt": "2026-12-07T15:57:48.727667Z",
+  "people": [
+    {
+      "qid": "Q141732725",
+      "name": "Martin Varley",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q141732725",
+        "name": "Martin Varley",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "businessperson",
+          "entrepreneur"
+        ],
+        "education": [],
+        "employers": [
+          {
+            "company": "Altitude Group Plc",
+            "start": "2005-01-01",
+            "end": "2018-01-01"
+          },
+          {
+            "company": "Altitude Group Plc",
+            "start": "2025-10-01",
+            "end": null
+          },
+          {
+            "company": "4imprint plc",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    }
+  ]
 }

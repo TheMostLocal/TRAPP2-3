@@ -1,6 +1,6 @@
 {
   "ticker": "CHRS",
-  "fetchedAt": "2026-11-30T15:53:36.290885Z",
+  "fetchedAt": "2026-12-07T15:57:48.734513Z",
   "people": [
     {
       "qid": "Q141592937",
@@ -18,8 +18,8 @@
           "researcher"
         ],
         "education": [
-          "Temple University",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "Temple University"
         ],
         "employers": [
           {

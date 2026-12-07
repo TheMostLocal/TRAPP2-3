@@ -1,12 +1,12 @@
 {
   "qid": "Q55114633",
   "name": "Ryan Cohen",
-  "dateOfBirth": null,
+  "dateOfBirth": "1986-01-01",
   "birthPlace": "Montreal",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ryan%20Cohen%202019.jpg",
   "occupations": [
-    "entrepreneur",
-    "business executive"
+    "business executive",
+    "entrepreneur"
   ],
   "education": [],
   "employers": [

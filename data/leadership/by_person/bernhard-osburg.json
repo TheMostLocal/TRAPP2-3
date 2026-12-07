@@ -1,0 +1,32 @@
+{
+  "qid": "Q136823654",
+  "name": "Bernhard Osburg",
+  "dateOfBirth": "1968-09-22",
+  "birthPlace": "Duisburg",
+  "image": null,
+  "occupations": [
+    "manager",
+    "mechanical engineer",
+    "executive",
+    "joiner"
+  ],
+  "education": [],
+  "employers": [],
+  "positions": [
+    {
+      "title": "board member",
+      "company": null,
+      "start": null,
+      "end": null
+    },
+    {
+      "title": "chairperson of the executive board",
+      "company": null,
+      "start": null,
+      "end": null
+    }
+  ],
+  "currentTickers": [
+    "DB"
+  ]
+}

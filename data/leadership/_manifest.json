@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T19:35:37.442906Z",
-  "totalPeople": 140,
-  "totalTickers": 42,
-  "lastRangeFilter": "N-Z",
-  "thisRunPeople": 50,
-  "thisRunTickers": 109,
+  "generatedAt": "2026-12-07T15:57:48.763190Z",
+  "totalPeople": 145,
+  "totalTickers": 44,
+  "lastRangeFilter": "A-G",
+  "thisRunPeople": 66,
+  "thisRunTickers": 85,
   "index": [
     {
       "qid": "Q370191",
@@ -934,26 +934,6 @@
       "employersCount": 2
     },
     {
-      "qid": "Q6195201",
-      "name": "Jim Giannopulos",
-      "slug": "jim-giannopulos",
-      "tickers": [
-        "PARA"
-      ],
-      "positionsCount": 0,
-      "employersCount": 0
-    },
-    {
-      "qid": "Q361208",
-      "name": "Adolph Zukor",
-      "slug": "adolph-zukor",
-      "tickers": [
-        "PARA"
-      ],
-      "positionsCount": 0,
-      "employersCount": 3
-    },
-    {
       "qid": "Q8018403",
       "name": "William Shippen",
       "slug": "william-shippen",
@@ -1418,6 +1398,77 @@
       ],
       "positionsCount": 0,
       "employersCount": 1
+    },
+    {
+      "qid": "Q141732725",
+      "name": "Martin Varley",
+      "slug": "martin-varley",
+      "tickers": [
+        "ALT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 3
+    },
+    {
+      "qid": "Q122493854",
+      "name": "Oliver Reichert",
+      "slug": "oliver-reichert",
+      "tickers": [
+        "BIRK"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q110575517",
+      "name": "Karl Birkenstock",
+      "slug": "karl-birkenstock",
+      "tickers": [
+        "BIRK"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q136823654",
+      "name": "Bernhard Osburg",
+      "slug": "bernhard-osburg",
+      "tickers": [
+        "DB"
+      ],
+      "positionsCount": 2,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q112960765",
+      "name": "Daniela Gerd tom Markotten",
+      "slug": "daniela-gerd-tom-markotten",
+      "tickers": [
+        "DB"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q65770093",
+      "name": "Michael Peterson",
+      "slug": "michael-peterson",
+      "tickers": [
+        "DB"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q42939881",
+      "name": "Martin Seiler",
+      "slug": "martin-seiler",
+      "tickers": [
+        "DB"
+      ],
+      "positionsCount": 1,
+      "employersCount": 1
     }
-  ]
+  ],
+  "prunedAt": "2026-12-07T15:57:48.767596Z"
 }

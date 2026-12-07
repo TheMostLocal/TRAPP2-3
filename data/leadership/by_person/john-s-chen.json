@@ -9,10 +9,10 @@
     "businessperson"
   ],
   "education": [
-    "Northfield Mount Hermon School",
-    "La Salle College",
     "Brown University",
-    "California Institute of Technology"
+    "California Institute of Technology",
+    "Northfield Mount Hermon School",
+    "La Salle College"
   ],
   "employers": [
     {
