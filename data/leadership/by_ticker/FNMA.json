@@ -1,6 +1,6 @@
 {
   "ticker": "FNMA",
-  "fetchedAt": "2026-11-30T15:53:36.298278Z",
+  "fetchedAt": "2026-12-07T15:57:48.743047Z",
   "people": [
     {
       "qid": "Q18085292",
@@ -14,23 +14,33 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "lawyer",
-          "entrepreneur"
+          "entrepreneur",
+          "lawyer"
         ],
         "education": [
-          "New York University School of Law",
-          "Cornell University"
+          "Cornell University",
+          "New York University School of Law"
         ],
         "employers": [
+          {
+            "company": "Credit Suisse",
+            "start": "2000-01-01",
+            "end": "2001-01-01"
+          },
           {
             "company": "Deutsche Bank",
             "start": "2002-01-01",
             "end": "2004-01-01"
           },
           {
-            "company": "Bank of America",
-            "start": "2004-01-01",
-            "end": "2009-01-01"
+            "company": "Silicon Valley Bridge Bank",
+            "start": "2023-03-13",
+            "end": null
+          },
+          {
+            "company": "Donaldson, Lufkin & Jenrette",
+            "start": "1996-01-01",
+            "end": "2000-01-01"
           },
           {
             "company": "Fannie Mae",
@@ -48,19 +58,9 @@
             "end": "2018-01-01"
           },
           {
-            "company": "Silicon Valley Bridge Bank",
-            "start": "2023-03-13",
-            "end": null
-          },
-          {
-            "company": "Donaldson, Lufkin & Jenrette",
-            "start": "1996-01-01",
-            "end": "2000-01-01"
-          },
-          {
-            "company": "Credit Suisse",
-            "start": "2000-01-01",
-            "end": "2001-01-01"
+            "company": "Bank of America",
+            "start": "2004-01-01",
+            "end": "2009-01-01"
           }
         ],
         "positions": [
@@ -217,10 +217,10 @@
         "birthPlace": "Wichita",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheila%20Bair%20-%20PopTech%202012%20%28cropped%29.jpg",
         "occupations": [
-          "university teacher",
-          "economist",
           "politician",
           "businessperson",
+          "university teacher",
+          "economist",
           "lawyer"
         ],
         "education": [
@@ -284,8 +284,8 @@
         "birthPlace": "Murcia",
         "image": null,
         "occupations": [
-          "adjunct professor",
-          "businessperson"
+          "businessperson",
+          "adjunct professor"
         ],
         "education": [
           "College of Europe",
@@ -330,8 +330,8 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Karin%20Kimbrough%20at%20Jobs%20Reset%20Summit.jpg",
         "occupations": [
-          "economist",
-          "businessperson"
+          "businessperson",
+          "economist"
         ],
         "education": [
           "John F. Kennedy School of Government",
@@ -376,9 +376,9 @@
           "businessperson"
         ],
         "education": [
-          "Yale University",
           "Boston University",
-          "Fisk University"
+          "Fisk University",
+          "Yale University"
         ],
         "employers": [],
         "positions": []
@@ -426,11 +426,6 @@
         ],
         "employers": [
           {
-            "company": "Leidos",
-            "start": "2007-01-01",
-            "end": "2013-01-01"
-          },
-          {
             "company": "Defense Advanced Research Projects Agency",
             "start": null,
             "end": null
@@ -439,6 +434,11 @@
             "company": "University of Minnesota",
             "start": null,
             "end": null
+          },
+          {
+            "company": "Leidos",
+            "start": "2007-01-01",
+            "end": "2013-01-01"
           }
         ],
         "positions": []
@@ -477,8 +477,8 @@
         "image": null,
         "occupations": [
           "university teacher",
-          "jurist",
-          "law professor"
+          "law professor",
+          "jurist"
         ],
         "education": [],
         "employers": [],

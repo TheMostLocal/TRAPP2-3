@@ -1,6 +1,6 @@
 {
   "ticker": "EXPE",
-  "fetchedAt": "2026-11-30T15:53:36.297312Z",
+  "fetchedAt": "2026-12-07T15:57:48.741885Z",
   "people": [
     {
       "qid": "Q115614624",
@@ -17,8 +17,8 @@
           "business executive"
         ],
         "education": [
-          "University of California, Berkeley",
-          "Kellogg School of Management"
+          "Kellogg School of Management",
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -50,19 +50,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Barry%20Diller%20Shankbone%20Metropolitan%20Opera%202009.jpg",
         "occupations": [
           "film producer",
-          "entrepreneur",
-          "business executive"
+          "business executive",
+          "entrepreneur"
         ],
         "education": [
-          "Beverly Hills High School",
-          "University of California, Los Angeles"
+          "University of California, Los Angeles",
+          "Beverly Hills High School"
         ],
         "employers": [
-          {
-            "company": "William Morris Agency",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Paramount Pictures",
             "start": null,
@@ -70,6 +65,11 @@
           },
           {
             "company": "American Broadcasting Company",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "William Morris Agency",
             "start": null,
             "end": null
           }
@@ -89,30 +89,25 @@
         "birthPlace": "Little Rock",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chelsea%20Clinton%20at%20the%20British%20Embassy%20in%20Washington%2C%20D.C.%20on%20January%208%2C%202024%20%28cropped%29.jpg",
         "occupations": [
-          "children's writer",
           "film producer",
-          "political scientist",
           "journalist",
           "university teacher",
+          "political scientist",
+          "businessperson",
+          "writer",
           "historian",
           "entrepreneur",
-          "businessperson",
-          "writer"
+          "children's writer"
         ],
         "education": [
+          "Stanford University",
           "Sidwell Friends School",
           "Robert F. Wagner Graduate School of Public Service",
           "University College, Oxford",
-          "Stanford University",
           "Mann Arts and Science Magnet Middle School",
           "Columbia University Mailman School of Public Health"
         ],
         "employers": [
-          {
-            "company": "Clinton Foundation",
-            "start": "2011-01-01",
-            "end": null
-          },
           {
             "company": "McKinsey & Company",
             "start": "2003-01-01",
@@ -136,6 +131,11 @@
           {
             "company": "Columbia University Mailman School of Public Health",
             "start": "2012-01-01",
+            "end": null
+          },
+          {
+            "company": "Clinton Foundation",
+            "start": "2011-01-01",
             "end": null
           },
           {

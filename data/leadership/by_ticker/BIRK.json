@@ -1,5 +1,52 @@
 {
   "ticker": "BIRK",
-  "fetchedAt": "2026-11-30T15:53:36.288016Z",
-  "people": []
+  "fetchedAt": "2026-12-07T15:57:48.731163Z",
+  "people": [
+    {
+      "qid": "Q122493854",
+      "name": "Oliver Reichert",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q122493854",
+        "name": "Oliver Reichert",
+        "dateOfBirth": "1971-03-02",
+        "birthPlace": null,
+        "image": null,
+        "occupations": [],
+        "education": [],
+        "employers": [
+          {
+            "company": "Sport1",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q110575517",
+      "name": "Karl Birkenstock",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q110575517",
+        "name": "Karl Birkenstock",
+        "dateOfBirth": "1939-01-01",
+        "birthPlace": null,
+        "image": null,
+        "occupations": [],
+        "education": [],
+        "employers": [
+          {
+            "company": "Birkenstock",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    }
+  ]
 }

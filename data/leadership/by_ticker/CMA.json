@@ -1,6 +1,6 @@
 {
   "ticker": "CMA",
-  "fetchedAt": "2026-11-30T15:53:36.291817Z",
+  "fetchedAt": "2026-12-07T15:57:48.735583Z",
   "people": [
     {
       "qid": "Q55259271",
@@ -112,8 +112,8 @@
           "physician"
         ],
         "education": [
-          "University of Sydney",
-          "University of Edinburgh"
+          "University of Edinburgh",
+          "University of Sydney"
         ],
         "employers": [
           {
@@ -194,8 +194,8 @@
         "birthPlace": "Inverness",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Alexander%20Grant.jpg",
         "occupations": [
-          "politician",
-          "physician"
+          "physician",
+          "politician"
         ],
         "education": [],
         "employers": [],
@@ -217,6 +217,64 @@
             "company": null,
             "start": "1867-08-07",
             "end": "1872-07-19"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q62061334",
+      "name": "George Edgeworth Fenwick",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q62061334",
+        "name": "George Edgeworth Fenwick",
+        "dateOfBirth": "1825-01-01",
+        "birthPlace": "Quebec City",
+        "image": null,
+        "occupations": [
+          "university teacher",
+          "physician"
+        ],
+        "education": [
+          "McGill University"
+        ],
+        "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q61645235",
+      "name": "Gigi Osler",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q61645235",
+        "name": "Gigi Osler",
+        "dateOfBirth": "1968-09-09",
+        "birthPlace": "Winnipeg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/F%20Gigi%20Osler%2C%20Canadian%20Medical%20Association.jpg",
+        "occupations": [
+          "surgeon",
+          "university teacher",
+          "physician"
+        ],
+        "education": [
+          "University of Manitoba"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "member of the Senate of Canada",
+            "company": null,
+            "start": "2025-04-28",
+            "end": null
+          },
+          {
+            "title": "member of the Senate of Canada",
+            "company": null,
+            "start": "2022-09-26",
+            "end": "2025-04-27"
           }
         ]
       }
@@ -303,8 +361,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "politician",
-          "physician"
+          "physician",
+          "politician"
         ],
         "education": [
           "University of Edinburgh"
@@ -391,9 +449,9 @@
         "occupations": [
           "banker",
           "surgeon",
-          "politician",
           "physician",
-          "writer"
+          "writer",
+          "politician"
         ],
         "education": [
           "McGill University"
@@ -434,64 +492,6 @@
       }
     },
     {
-      "qid": "Q62061334",
-      "name": "George Edgeworth Fenwick",
-      "role_at_company": "Chairperson",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q62061334",
-        "name": "George Edgeworth Fenwick",
-        "dateOfBirth": "1825-01-01",
-        "birthPlace": "Quebec City",
-        "image": null,
-        "occupations": [
-          "physician",
-          "university teacher"
-        ],
-        "education": [
-          "McGill University"
-        ],
-        "employers": [],
-        "positions": []
-      }
-    },
-    {
-      "qid": "Q61645235",
-      "name": "Gigi Osler",
-      "role_at_company": "Chairperson",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q61645235",
-        "name": "Gigi Osler",
-        "dateOfBirth": "1968-09-09",
-        "birthPlace": "Winnipeg",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/F%20Gigi%20Osler%2C%20Canadian%20Medical%20Association.jpg",
-        "occupations": [
-          "physician",
-          "surgeon",
-          "university teacher"
-        ],
-        "education": [
-          "University of Manitoba"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "member of the Senate of Canada",
-            "company": null,
-            "start": "2025-04-28",
-            "end": null
-          },
-          {
-            "title": "member of the Senate of Canada",
-            "company": null,
-            "start": "2022-09-26",
-            "end": "2025-04-27"
-          }
-        ]
-      }
-    },
-    {
       "qid": "Q80976",
       "name": "Prince Philip, Duke of Edinburgh",
       "role_at_company": "Chairperson",
@@ -503,10 +503,10 @@
         "birthPlace": "Corfu",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Duke%20of%20Edinburgh%2033%20Allan%20Warren.jpg",
         "occupations": [
-          "polo player",
           "military officer",
           "naval officer",
-          "prince consort"
+          "prince consort",
+          "polo player"
         ],
         "education": [
           "Cheam School",
@@ -562,6 +562,57 @@
       }
     },
     {
+      "qid": "Q3525153",
+      "name": "Thomas George Roddick",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q3525153",
+        "name": "Thomas George Roddick",
+        "dateOfBirth": "1846-07-31",
+        "birthPlace": "Harbour Grace",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20George%20Roddick.png",
+        "occupations": [
+          "surgeon",
+          "university teacher",
+          "dean",
+          "politician",
+          "physician"
+        ],
+        "education": [
+          "Nova Scotia Teachers College",
+          "McGill Faculty of Medicine and Health Sciences"
+        ],
+        "employers": [
+          {
+            "company": "McGill University",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "member of the House of Commons of Canada",
+            "company": null,
+            "start": "1900-11-07",
+            "end": "1904-11-02"
+          },
+          {
+            "title": "member of the House of Commons of Canada",
+            "company": null,
+            "start": "1896-06-23",
+            "end": "1900-11-06"
+          },
+          {
+            "title": "president",
+            "company": null,
+            "start": "1890-01-01",
+            "end": "1891-01-01"
+          }
+        ]
+      }
+    },
+    {
       "qid": "Q128672",
       "name": "Charles Tupper",
       "role_at_company": "Chairperson",
@@ -574,8 +625,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chas%20Tupper%20-%20GG%20Bain.jpg",
         "occupations": [
           "diplomat",
-          "politician",
           "lawyer",
+          "politician",
           "physician"
         ],
         "education": [
@@ -684,57 +735,6 @@
             "company": null,
             "start": "1864-05-11",
             "end": "1867-07-03"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q3525153",
-      "name": "Thomas George Roddick",
-      "role_at_company": "Chairperson",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q3525153",
-        "name": "Thomas George Roddick",
-        "dateOfBirth": "1846-07-31",
-        "birthPlace": "Harbour Grace",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20George%20Roddick.png",
-        "occupations": [
-          "surgeon",
-          "university teacher",
-          "dean",
-          "politician",
-          "physician"
-        ],
-        "education": [
-          "Nova Scotia Teachers College",
-          "McGill Faculty of Medicine and Health Sciences"
-        ],
-        "employers": [
-          {
-            "company": "McGill University",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "member of the House of Commons of Canada",
-            "company": null,
-            "start": "1900-11-07",
-            "end": "1904-11-02"
-          },
-          {
-            "title": "member of the House of Commons of Canada",
-            "company": null,
-            "start": "1896-06-23",
-            "end": "1900-11-06"
-          },
-          {
-            "title": "president",
-            "company": null,
-            "start": "1890-01-01",
-            "end": "1891-01-01"
           }
         ]
       }
