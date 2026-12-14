@@ -1,6 +1,6 @@
 {
   "ticker": "MGM",
-  "fetchedAt": "2026-12-07T17:14:16.016771Z",
+  "fetchedAt": "2026-12-14T22:54:43.792188Z",
   "people": [
     {
       "qid": "Q1373662",
@@ -14,8 +14,8 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marcus%20Loew.jpg",
         "occupations": [
-          "impresario",
           "film producer",
+          "impresario",
           "entrepreneur"
         ],
         "education": [],
@@ -41,8 +41,8 @@
         "birthPlace": "Dymer",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Louis%20B%20Mayer%20cropped.jpg",
         "occupations": [
-          "screenwriter",
-          "film producer"
+          "film producer",
+          "screenwriter"
         ],
         "education": [],
         "employers": [

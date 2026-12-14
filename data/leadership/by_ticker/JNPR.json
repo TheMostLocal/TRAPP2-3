@@ -1,6 +1,6 @@
 {
   "ticker": "JNPR",
-  "fetchedAt": "2026-12-07T17:14:16.011345Z",
+  "fetchedAt": "2026-12-14T22:54:43.785208Z",
   "people": [
     {
       "qid": "Q31099193",
@@ -36,9 +36,9 @@
           "businessperson"
         ],
         "education": [
+          "Indian Institute of Technology Kanpur",
           "University of Hawai\u02bbi System",
-          "Carnegie Mellon University",
-          "Indian Institute of Technology Kanpur"
+          "Carnegie Mellon University"
         ],
         "employers": [
           {

@@ -1,6 +1,6 @@
 {
   "ticker": "JEF",
-  "fetchedAt": "2026-12-07T17:14:16.010910Z",
+  "fetchedAt": "2026-12-14T22:54:43.784736Z",
   "people": [
     {
       "qid": "Q7323856",
@@ -19,8 +19,8 @@
           "financier"
         ],
         "education": [
-          "University of Rochester",
           "Stanford University",
+          "University of Rochester",
           "Pascack Hills High School",
           "Stanford Graduate School of Business"
         ],

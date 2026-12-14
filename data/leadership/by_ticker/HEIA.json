@@ -1,6 +1,6 @@
 {
   "ticker": "HEIA",
-  "fetchedAt": "2026-12-07T17:14:16.006620Z",
+  "fetchedAt": "2026-12-14T22:54:43.779968Z",
   "people": [
     {
       "qid": "Q4457610",
@@ -11,7 +11,7 @@
         "qid": "Q4457610",
         "name": "Jean-Fran\u00e7ois van Boxmeer",
         "dateOfBirth": "1961-09-10",
-        "birthPlace": null,
+        "birthPlace": "Elsene/Ixelles",
         "image": null,
         "occupations": [
           "entrepreneur"
@@ -58,9 +58,9 @@
         "birthPlace": "Amsterdam",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Freddy%20Heineken%201987.jpg",
         "occupations": [
-          "stockbroker",
           "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "stockbroker"
         ],
         "education": [],
         "employers": [
@@ -94,8 +94,8 @@
         "occupations": [
           "collector",
           "brewer",
-          "merchant",
-          "entrepreneur"
+          "entrepreneur",
+          "merchant"
         ],
         "education": [],
         "employers": [
