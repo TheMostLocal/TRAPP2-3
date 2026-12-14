@@ -1,6 +1,6 @@
 {
   "ticker": "HP",
-  "fetchedAt": "2026-12-07T17:14:16.007469Z",
+  "fetchedAt": "2026-12-14T22:54:43.781002Z",
   "people": [
     {
       "qid": "Q73185799",
@@ -101,7 +101,7 @@
         "qid": "Q18379146",
         "name": "Bruce Broussard",
         "dateOfBirth": "1963-01-01",
-        "birthPlace": null,
+        "birthPlace": "Hamilton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/President%20Trump%20Delivers%20Remarks%20on%20Protecting%20Seniors%20with%20Diabetes%20%2849942093502%29%20%28cropped%29.jpg",
         "occupations": [
           "businessperson"
@@ -177,8 +177,8 @@
           "banker"
         ],
         "education": [
-          "Radcliffe College",
-          "Harvard University"
+          "Harvard University",
+          "Radcliffe College"
         ],
         "employers": [],
         "positions": [
@@ -204,8 +204,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Princeton University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Princeton University"
         ],
         "employers": [],
         "positions": []
@@ -359,9 +359,9 @@
         "birthPlace": "Pueblo",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David-Packard-DepSecDef.jpg",
         "occupations": [
-          "computer scientist",
           "entrepreneur",
-          "engineer"
+          "engineer",
+          "computer scientist"
         ],
         "education": [
           "Stanford University",
