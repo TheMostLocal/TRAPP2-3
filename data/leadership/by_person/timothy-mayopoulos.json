@@ -14,6 +14,11 @@
   ],
   "employers": [
     {
+      "company": "Bank of America",
+      "start": "2004-01-01",
+      "end": "2009-01-01"
+    },
+    {
       "company": "Credit Suisse",
       "start": "2000-01-01",
       "end": "2001-01-01"
@@ -47,32 +52,9 @@
       "company": "Fannie Mae",
       "start": "2012-01-01",
       "end": "2018-01-01"
-    },
-    {
-      "company": "Bank of America",
-      "start": "2004-01-01",
-      "end": "2009-01-01"
     }
   ],
   "positions": [
-    {
-      "title": "board of directors member",
-      "company": null,
-      "start": null,
-      "end": null
-    },
-    {
-      "title": "general counsel",
-      "company": null,
-      "start": "2009-01-01",
-      "end": "2010-01-01"
-    },
-    {
-      "title": "chief executive officer",
-      "company": null,
-      "start": "2012-01-01",
-      "end": "2018-01-01"
-    },
     {
       "title": "chief executive officer",
       "company": null,
@@ -92,10 +74,16 @@
       "end": "2018-01-01"
     },
     {
-      "title": "member of the board of trustees",
+      "title": "board of directors member",
       "company": null,
       "start": null,
       "end": null
+    },
+    {
+      "title": "chief executive officer",
+      "company": null,
+      "start": "2012-01-01",
+      "end": "2018-01-01"
     },
     {
       "title": "chief administrative officer",
@@ -105,6 +93,18 @@
     },
     {
       "title": "executive vice president",
+      "company": null,
+      "start": "2009-01-01",
+      "end": "2010-01-01"
+    },
+    {
+      "title": "member of the board of trustees",
+      "company": null,
+      "start": null,
+      "end": null
+    },
+    {
+      "title": "general counsel",
       "company": null,
       "start": "2009-01-01",
       "end": "2010-01-01"

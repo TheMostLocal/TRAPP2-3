@@ -1,6 +1,6 @@
 {
   "ticker": "CHRS",
-  "fetchedAt": "2026-12-07T15:57:48.734513Z",
+  "fetchedAt": "2026-12-14T21:25:39.534273Z",
   "people": [
     {
       "qid": "Q141592937",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "archaeologist",
-          "researcher"
+          "researcher",
+          "archaeologist"
         ],
         "education": [
           "University of Pennsylvania",

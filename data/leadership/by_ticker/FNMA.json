@@ -1,6 +1,6 @@
 {
   "ticker": "FNMA",
-  "fetchedAt": "2026-12-07T15:57:48.743047Z",
+  "fetchedAt": "2026-12-14T21:25:39.536557Z",
   "people": [
     {
       "qid": "Q18085292",
@@ -22,6 +22,11 @@
           "New York University School of Law"
         ],
         "employers": [
+          {
+            "company": "Bank of America",
+            "start": "2004-01-01",
+            "end": "2009-01-01"
+          },
           {
             "company": "Credit Suisse",
             "start": "2000-01-01",
@@ -56,32 +61,9 @@
             "company": "Fannie Mae",
             "start": "2012-01-01",
             "end": "2018-01-01"
-          },
-          {
-            "company": "Bank of America",
-            "start": "2004-01-01",
-            "end": "2009-01-01"
           }
         ],
         "positions": [
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "general counsel",
-            "company": null,
-            "start": "2009-01-01",
-            "end": "2010-01-01"
-          },
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "2012-01-01",
-            "end": "2018-01-01"
-          },
           {
             "title": "chief executive officer",
             "company": null,
@@ -101,10 +83,16 @@
             "end": "2018-01-01"
           },
           {
-            "title": "member of the board of trustees",
+            "title": "board of directors member",
             "company": null,
             "start": null,
             "end": null
+          },
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2012-01-01",
+            "end": "2018-01-01"
           },
           {
             "title": "chief administrative officer",
@@ -114,6 +102,18 @@
           },
           {
             "title": "executive vice president",
+            "company": null,
+            "start": "2009-01-01",
+            "end": "2010-01-01"
+          },
+          {
+            "title": "member of the board of trustees",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "general counsel",
             "company": null,
             "start": "2009-01-01",
             "end": "2010-01-01"
@@ -170,8 +170,8 @@
         "birthPlace": "Sheffield",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Simon%20Johnson%2C%202024%20Nobel%20Prize%20Laureate%20in%20Economics%204%20%28cropped%29.jpg",
         "occupations": [
-          "economist",
-          "university teacher"
+          "university teacher",
+          "economist"
         ],
         "education": [
           "Massachusetts Institute of Technology",
@@ -217,11 +217,11 @@
         "birthPlace": "Wichita",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheila%20Bair%20-%20PopTech%202012%20%28cropped%29.jpg",
         "occupations": [
-          "politician",
-          "businessperson",
           "university teacher",
-          "economist",
-          "lawyer"
+          "businessperson",
+          "politician",
+          "lawyer",
+          "economist"
         ],
         "education": [
           "University of Kansas",
@@ -264,9 +264,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Stanford Graduate School of Business",
           "University of California, Los Angeles",
-          "Harvard Medical School"
+          "Harvard Medical School",
+          "Stanford Graduate School of Business"
         ],
         "employers": [],
         "positions": []
@@ -289,8 +289,8 @@
         ],
         "education": [
           "College of Europe",
-          "Yale University",
-          "London School of Economics and Political Science"
+          "London School of Economics and Political Science",
+          "Yale University"
         ],
         "employers": [],
         "positions": []
@@ -330,8 +330,8 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Karin%20Kimbrough%20at%20Jobs%20Reset%20Summit.jpg",
         "occupations": [
-          "businessperson",
-          "economist"
+          "economist",
+          "businessperson"
         ],
         "education": [
           "John F. Kennedy School of Government",
@@ -376,9 +376,9 @@
           "businessperson"
         ],
         "education": [
+          "Yale University",
           "Boston University",
-          "Fisk University",
-          "Yale University"
+          "Fisk University"
         ],
         "employers": [],
         "positions": []
@@ -476,8 +476,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "university teacher",
           "law professor",
+          "university teacher",
           "jurist"
         ],
         "education": [],
