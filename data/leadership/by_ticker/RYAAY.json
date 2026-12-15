@@ -1,6 +1,6 @@
 {
   "ticker": "RYAAY",
-  "fetchedAt": "2026-12-07T20:15:38.046761Z",
+  "fetchedAt": "2026-12-15T02:21:52.049882Z",
   "people": [
     {
       "qid": "Q137910641",
@@ -39,13 +39,13 @@
         "birthPlace": "Los Angeles",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Bonderman.jpg",
         "occupations": [
-          "financier",
-          "lawyer"
+          "lawyer",
+          "financier"
         ],
         "education": [
-          "Harvard Law School",
           "University High School",
-          "University of Washington Michael G. Foster School of Business"
+          "University of Washington Michael G. Foster School of Business",
+          "Harvard Law School"
         ],
         "employers": [
           {

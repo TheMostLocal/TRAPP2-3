@@ -1,6 +1,6 @@
 {
   "ticker": "SPCX",
-  "fetchedAt": "2026-12-07T20:15:38.050071Z",
+  "fetchedAt": "2026-12-15T02:21:52.053064Z",
   "people": [
     {
       "qid": "Q317521",
@@ -14,44 +14,29 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
+          "financier",
           "technology entrepreneur",
           "philanthropist",
           "dub actor",
-          "programmer",
-          "financier",
           "investor",
-          "engineer",
           "civil servant",
+          "programmer",
+          "engineer",
           "entrepreneur",
           "politician"
         ],
         "education": [
-          "University of Pretoria",
+          "Stanford University",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
+          "University of Pennsylvania",
+          "Smith School of Business",
           "Queen's University",
           "The Wharton School",
-          "Stanford University",
-          "Smith School of Business",
-          "University of Pennsylvania"
+          "University of Pretoria"
         ],
         "employers": [
-          {
-            "company": "SolarCity",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "OpenAI",
-            "start": "2015-12-11",
-            "end": "2019-01-01"
-          },
-          {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
           {
             "company": "Neuralink",
             "start": "2016-07-01",
@@ -63,13 +48,28 @@
             "end": "2025-05-30"
           },
           {
+            "company": "PayPal",
+            "start": "1998-12-01",
+            "end": null
+          },
+          {
+            "company": "SolarCity",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Tesla",
             "start": "2004-04-23",
             "end": null
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "OpenAI",
+            "start": "2015-12-11",
+            "end": "2019-01-01"
+          },
+          {
+            "company": "The Boring Company",
+            "start": "2016-12-17",
             "end": null
           },
           {
@@ -131,13 +131,13 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jurvetson%202025.jpg",
         "occupations": [
           "business executive",
-          "philanthropist",
-          "businessperson"
+          "businessperson",
+          "philanthropist"
         ],
         "education": [
-          "Stanford University",
           "St. Mark's School of Texas",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -294,7 +294,7 @@
         "qid": "Q111928349",
         "name": "Antonio Gracias",
         "dateOfBirth": null,
-        "birthPlace": null,
+        "birthPlace": "Detroit",
         "image": null,
         "occupations": [
           "businessperson"
@@ -323,9 +323,9 @@
           "venture capitalist"
         ],
         "education": [
-          "University of California, Los Angeles",
           "Stanford Law School",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "University of California, Los Angeles"
         ],
         "employers": [],
         "positions": [
@@ -356,44 +356,29 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
+          "financier",
           "technology entrepreneur",
           "philanthropist",
           "dub actor",
-          "programmer",
-          "financier",
           "investor",
-          "engineer",
           "civil servant",
+          "programmer",
+          "engineer",
           "entrepreneur",
           "politician"
         ],
         "education": [
-          "University of Pretoria",
+          "Stanford University",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
+          "University of Pennsylvania",
+          "Smith School of Business",
           "Queen's University",
           "The Wharton School",
-          "Stanford University",
-          "Smith School of Business",
-          "University of Pennsylvania"
+          "University of Pretoria"
         ],
         "employers": [
-          {
-            "company": "SolarCity",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "OpenAI",
-            "start": "2015-12-11",
-            "end": "2019-01-01"
-          },
-          {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
           {
             "company": "Neuralink",
             "start": "2016-07-01",
@@ -405,13 +390,28 @@
             "end": "2025-05-30"
           },
           {
+            "company": "PayPal",
+            "start": "1998-12-01",
+            "end": null
+          },
+          {
+            "company": "SolarCity",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Tesla",
             "start": "2004-04-23",
             "end": null
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "OpenAI",
+            "start": "2015-12-11",
+            "end": "2019-01-01"
+          },
+          {
+            "company": "The Boring Company",
+            "start": "2016-12-17",
             "end": null
           },
           {
@@ -472,44 +472,29 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
+          "financier",
           "technology entrepreneur",
           "philanthropist",
           "dub actor",
-          "programmer",
-          "financier",
           "investor",
-          "engineer",
           "civil servant",
+          "programmer",
+          "engineer",
           "entrepreneur",
           "politician"
         ],
         "education": [
-          "University of Pretoria",
+          "Stanford University",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
+          "University of Pennsylvania",
+          "Smith School of Business",
           "Queen's University",
           "The Wharton School",
-          "Stanford University",
-          "Smith School of Business",
-          "University of Pennsylvania"
+          "University of Pretoria"
         ],
         "employers": [
-          {
-            "company": "SolarCity",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "OpenAI",
-            "start": "2015-12-11",
-            "end": "2019-01-01"
-          },
-          {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
           {
             "company": "Neuralink",
             "start": "2016-07-01",
@@ -521,13 +506,28 @@
             "end": "2025-05-30"
           },
           {
+            "company": "PayPal",
+            "start": "1998-12-01",
+            "end": null
+          },
+          {
+            "company": "SolarCity",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Tesla",
             "start": "2004-04-23",
             "end": null
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "OpenAI",
+            "start": "2015-12-11",
+            "end": "2019-01-01"
+          },
+          {
+            "company": "The Boring Company",
+            "start": "2016-12-17",
             "end": null
           },
           {

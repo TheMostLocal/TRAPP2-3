@@ -1,6 +1,6 @@
 {
   "ticker": "NEU",
-  "fetchedAt": "2026-12-07T20:15:38.037096Z",
+  "fetchedAt": "2026-12-15T02:21:52.040106Z",
   "people": [
     {
       "qid": "Q6281101",
@@ -19,8 +19,8 @@
           "university president"
         ],
         "education": [
-          "University of Paris",
           "Saint Joseph University of Beirut",
+          "University of Paris",
           "Massachusetts Institute of Technology"
         ],
         "employers": [

@@ -5,44 +5,29 @@
   "birthPlace": "Pretoria",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
   "occupations": [
+    "financier",
     "technology entrepreneur",
     "philanthropist",
     "dub actor",
-    "programmer",
-    "financier",
     "investor",
-    "engineer",
     "civil servant",
+    "programmer",
+    "engineer",
     "entrepreneur",
     "politician"
   ],
   "education": [
-    "University of Pretoria",
+    "Stanford University",
     "Bryanston High School",
     "Waterkloof House Preparatory School",
     "Pretoria Boys High School",
+    "University of Pennsylvania",
+    "Smith School of Business",
     "Queen's University",
     "The Wharton School",
-    "Stanford University",
-    "Smith School of Business",
-    "University of Pennsylvania"
+    "University of Pretoria"
   ],
   "employers": [
-    {
-      "company": "SolarCity",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "OpenAI",
-      "start": "2015-12-11",
-      "end": "2019-01-01"
-    },
-    {
-      "company": "The Boring Company",
-      "start": "2016-12-17",
-      "end": null
-    },
     {
       "company": "Neuralink",
       "start": "2016-07-01",
@@ -54,13 +39,28 @@
       "end": "2025-05-30"
     },
     {
+      "company": "PayPal",
+      "start": "1998-12-01",
+      "end": null
+    },
+    {
+      "company": "SolarCity",
+      "start": null,
+      "end": null
+    },
+    {
       "company": "Tesla",
       "start": "2004-04-23",
       "end": null
     },
     {
-      "company": "PayPal",
-      "start": "1998-12-01",
+      "company": "OpenAI",
+      "start": "2015-12-11",
+      "end": "2019-01-01"
+    },
+    {
+      "company": "The Boring Company",
+      "start": "2016-12-17",
       "end": null
     },
     {
