@@ -1,6 +1,6 @@
 {
   "ticker": "SPCX",
-  "fetchedAt": "2026-12-15T02:21:52.053064Z",
+  "fetchedAt": "2026-12-21T15:54:42.613366Z",
   "people": [
     {
       "qid": "Q317521",
@@ -16,50 +16,40 @@
         "occupations": [
           "financier",
           "technology entrepreneur",
-          "philanthropist",
-          "dub actor",
           "investor",
-          "civil servant",
+          "dub actor",
+          "philanthropist",
           "programmer",
           "engineer",
+          "civil servant",
           "entrepreneur",
           "politician"
         ],
         "education": [
+          "University of Pennsylvania",
           "Stanford University",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pennsylvania",
-          "Smith School of Business",
           "Queen's University",
           "The Wharton School",
+          "Smith School of Business",
           "University of Pretoria"
         ],
         "employers": [
-          {
-            "company": "Neuralink",
-            "start": "2016-07-01",
-            "end": null
-          },
           {
             "company": "Department of Government Efficiency",
             "start": "2025-01-20",
             "end": "2025-05-30"
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "Neuralink",
+            "start": "2016-07-01",
             "end": null
           },
           {
             "company": "SolarCity",
             "start": null,
-            "end": null
-          },
-          {
-            "company": "Tesla",
-            "start": "2004-04-23",
             "end": null
           },
           {
@@ -70,6 +60,16 @@
           {
             "company": "The Boring Company",
             "start": "2016-12-17",
+            "end": null
+          },
+          {
+            "company": "Tesla",
+            "start": "2004-04-23",
+            "end": null
+          },
+          {
+            "company": "PayPal",
+            "start": "1998-12-01",
             "end": null
           },
           {
@@ -130,8 +130,8 @@
         "birthPlace": "Arizona",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jurvetson%202025.jpg",
         "occupations": [
-          "business executive",
           "businessperson",
+          "business executive",
           "philanthropist"
         ],
         "education": [
@@ -197,8 +197,8 @@
         "birthPlace": "Evanston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gwynne%20Shotwell%20at%20pre-launch%20briefing%20for%20CRS-2%20mission%20%28KSC-2013-1704%29.jpg",
         "occupations": [
-          "businessperson",
           "entrepreneur",
+          "businessperson",
           "military flight engineer"
         ],
         "education": [
@@ -260,17 +260,17 @@
         "education": [],
         "employers": [
           {
+            "company": "SpaceX",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Mindspeed Technologies",
             "start": null,
             "end": null
           },
           {
             "company": "Broadcom",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "SpaceX",
             "start": null,
             "end": null
           }
@@ -323,9 +323,9 @@
           "venture capitalist"
         ],
         "education": [
+          "University of California, Los Angeles",
           "Stanford Law School",
-          "Stanford Graduate School of Business",
-          "University of California, Los Angeles"
+          "Stanford Graduate School of Business"
         ],
         "employers": [],
         "positions": [
@@ -358,50 +358,40 @@
         "occupations": [
           "financier",
           "technology entrepreneur",
-          "philanthropist",
-          "dub actor",
           "investor",
-          "civil servant",
+          "dub actor",
+          "philanthropist",
           "programmer",
           "engineer",
+          "civil servant",
           "entrepreneur",
           "politician"
         ],
         "education": [
+          "University of Pennsylvania",
           "Stanford University",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pennsylvania",
-          "Smith School of Business",
           "Queen's University",
           "The Wharton School",
+          "Smith School of Business",
           "University of Pretoria"
         ],
         "employers": [
-          {
-            "company": "Neuralink",
-            "start": "2016-07-01",
-            "end": null
-          },
           {
             "company": "Department of Government Efficiency",
             "start": "2025-01-20",
             "end": "2025-05-30"
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "Neuralink",
+            "start": "2016-07-01",
             "end": null
           },
           {
             "company": "SolarCity",
             "start": null,
-            "end": null
-          },
-          {
-            "company": "Tesla",
-            "start": "2004-04-23",
             "end": null
           },
           {
@@ -412,6 +402,16 @@
           {
             "company": "The Boring Company",
             "start": "2016-12-17",
+            "end": null
+          },
+          {
+            "company": "Tesla",
+            "start": "2004-04-23",
+            "end": null
+          },
+          {
+            "company": "PayPal",
+            "start": "1998-12-01",
             "end": null
           },
           {
@@ -474,50 +474,40 @@
         "occupations": [
           "financier",
           "technology entrepreneur",
-          "philanthropist",
-          "dub actor",
           "investor",
-          "civil servant",
+          "dub actor",
+          "philanthropist",
           "programmer",
           "engineer",
+          "civil servant",
           "entrepreneur",
           "politician"
         ],
         "education": [
+          "University of Pennsylvania",
           "Stanford University",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pennsylvania",
-          "Smith School of Business",
           "Queen's University",
           "The Wharton School",
+          "Smith School of Business",
           "University of Pretoria"
         ],
         "employers": [
-          {
-            "company": "Neuralink",
-            "start": "2016-07-01",
-            "end": null
-          },
           {
             "company": "Department of Government Efficiency",
             "start": "2025-01-20",
             "end": "2025-05-30"
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "Neuralink",
+            "start": "2016-07-01",
             "end": null
           },
           {
             "company": "SolarCity",
             "start": null,
-            "end": null
-          },
-          {
-            "company": "Tesla",
-            "start": "2004-04-23",
             "end": null
           },
           {
@@ -528,6 +518,16 @@
           {
             "company": "The Boring Company",
             "start": "2016-12-17",
+            "end": null
+          },
+          {
+            "company": "Tesla",
+            "start": "2004-04-23",
+            "end": null
+          },
+          {
+            "company": "PayPal",
+            "start": "1998-12-01",
             "end": null
           },
           {
