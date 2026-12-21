@@ -1,6 +1,6 @@
 {
   "ticker": "CMA",
-  "fetchedAt": "2026-12-14T21:25:39.534531Z",
+  "fetchedAt": "2026-12-21T12:07:17.471784Z",
   "people": [
     {
       "qid": "Q55259271",
@@ -108,12 +108,12 @@
         "birthPlace": "Hamilton",
         "image": null,
         "occupations": [
-          "journalist",
-          "physician"
+          "physician",
+          "journalist"
         ],
         "education": [
-          "University of Sydney",
-          "University of Edinburgh"
+          "University of Edinburgh",
+          "University of Sydney"
         ],
         "employers": [
           {
@@ -144,8 +144,8 @@
         "birthPlace": "Upper Canada",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wm%20Canniff.jpg",
         "occupations": [
-          "historian",
-          "surgeon"
+          "surgeon",
+          "historian"
         ],
         "education": [
           "New York University"
@@ -194,8 +194,8 @@
         "birthPlace": "Inverness",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Alexander%20Grant.jpg",
         "occupations": [
-          "physician",
-          "politician"
+          "politician",
+          "physician"
         ],
         "education": [],
         "employers": [],
@@ -233,8 +233,8 @@
         "birthPlace": "Quebec City",
         "image": null,
         "occupations": [
-          "physician",
-          "university teacher"
+          "university teacher",
+          "physician"
         ],
         "education": [
           "McGill University"
@@ -423,8 +423,26 @@
           {
             "title": "member of the Ontario Provincial Parliament",
             "company": null,
-            "start": null,
-            "end": null
+            "start": "1975-09-18",
+            "end": "1977-04-29"
+          },
+          {
+            "title": "member of the Ontario Provincial Parliament",
+            "company": null,
+            "start": "1985-05-02",
+            "end": "1987-07-31"
+          },
+          {
+            "title": "member of the Ontario Provincial Parliament",
+            "company": null,
+            "start": "1981-03-19",
+            "end": "1985-03-25"
+          },
+          {
+            "title": "member of the Ontario Provincial Parliament",
+            "company": null,
+            "start": "1977-06-09",
+            "end": "1981-02-02"
           },
           {
             "title": "president",
@@ -450,8 +468,8 @@
           "banker",
           "surgeon",
           "politician",
-          "writer",
-          "physician"
+          "physician",
+          "writer"
         ],
         "education": [
           "McGill University"
@@ -573,11 +591,11 @@
         "birthPlace": "Harbour Grace",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20George%20Roddick.png",
         "occupations": [
-          "university teacher",
           "surgeon",
-          "physician",
+          "university teacher",
+          "politician",
           "dean",
-          "politician"
+          "physician"
         ],
         "education": [
           "Nova Scotia Teachers College",
@@ -624,9 +642,9 @@
         "birthPlace": "Amherst",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chas%20Tupper%20-%20GG%20Bain.jpg",
         "occupations": [
-          "lawyer",
-          "politician",
           "diplomat",
+          "politician",
+          "lawyer",
           "physician"
         ],
         "education": [

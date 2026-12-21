@@ -1,6 +1,6 @@
 {
   "ticker": "ADDYY",
-  "fetchedAt": "2026-12-14T21:25:39.531767Z",
+  "fetchedAt": "2026-12-21T12:07:17.463017Z",
   "people": [
     {
       "qid": "Q370191",
@@ -21,11 +21,6 @@
         "education": [],
         "employers": [
           {
-            "company": "Adidas AG",
-            "start": "2023-01-01",
-            "end": null
-          },
-          {
             "company": "Salling Group",
             "start": null,
             "end": null
@@ -34,6 +29,11 @@
             "company": "Puma",
             "start": "2013-01-01",
             "end": "2022-01-01"
+          },
+          {
+            "company": "Adidas",
+            "start": "2023-01-01",
+            "end": null
           }
         ],
         "positions": []
@@ -51,14 +51,14 @@
         "birthPlace": "Herzogenaurach",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adi%20dassler%20young.jpg",
         "occupations": [
-          "politician",
           "fashion designer",
-          "entrepreneur"
+          "entrepreneur",
+          "politician"
         ],
         "education": [],
         "employers": [
           {
-            "company": "Adidas AG",
+            "company": "Adidas",
             "start": null,
             "end": null
           }

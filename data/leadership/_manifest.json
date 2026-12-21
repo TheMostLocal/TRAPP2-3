@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T02:21:52.075985Z",
+  "generatedAt": "2026-12-21T12:07:17.496394Z",
   "totalPeople": 145,
   "totalTickers": 44,
-  "lastRangeFilter": "N-Z",
-  "thisRunPeople": 49,
-  "thisRunTickers": 108,
+  "lastRangeFilter": "A-G",
+  "thisRunPeople": 66,
+  "thisRunTickers": 85,
   "index": [
     {
       "qid": "Q370191",
@@ -325,7 +325,7 @@
       "tickers": [
         "CMA"
       ],
-      "positionsCount": 2,
+      "positionsCount": 5,
       "employersCount": 0
     },
     {

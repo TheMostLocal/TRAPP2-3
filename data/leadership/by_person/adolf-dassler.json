@@ -5,14 +5,14 @@
   "birthPlace": "Herzogenaurach",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adi%20dassler%20young.jpg",
   "occupations": [
-    "politician",
     "fashion designer",
-    "entrepreneur"
+    "entrepreneur",
+    "politician"
   ],
   "education": [],
   "employers": [
     {
-      "company": "Adidas AG",
+      "company": "Adidas",
       "start": null,
       "end": null
     }
