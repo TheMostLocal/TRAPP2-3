@@ -1,6 +1,6 @@
 {
   "ticker": "JBLU",
-  "fetchedAt": "2026-12-14T22:54:43.784297Z",
+  "fetchedAt": "2026-12-21T13:20:14.406415Z",
   "people": [
     {
       "qid": "Q118088909",
@@ -15,8 +15,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Joanna%20Geraghty%20at%20World%20Economic%20Forum%20Davos%202021.png",
         "occupations": [
           "businessperson",
-          "lawyer",
-          "airline executive"
+          "airline executive",
+          "lawyer"
         ],
         "education": [
           "College of the Holy Cross",
