@@ -1,6 +1,6 @@
 {
   "ticker": "EXPE",
-  "fetchedAt": "2026-12-14T21:25:39.536219Z",
+  "fetchedAt": "2026-12-21T12:07:17.476991Z",
   "people": [
     {
       "qid": "Q115614624",
@@ -90,34 +90,24 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chelsea%20Clinton%20at%20the%20British%20Embassy%20in%20Washington%2C%20D.C.%20on%20January%208%2C%202024%20%28cropped%29.jpg",
         "occupations": [
           "children's writer",
-          "journalist",
           "film producer",
-          "businessperson",
-          "university teacher",
-          "political scientist",
-          "writer",
+          "journalist",
           "historian",
-          "entrepreneur"
+          "political scientist",
+          "entrepreneur",
+          "businessperson",
+          "writer",
+          "university teacher"
         ],
         "education": [
+          "Columbia University Mailman School of Public Health",
           "Sidwell Friends School",
           "Robert F. Wagner Graduate School of Public Service",
           "University College, Oxford",
           "Stanford University",
-          "Mann Arts and Science Magnet Middle School",
-          "Columbia University Mailman School of Public Health"
+          "Mann Arts and Science Magnet Middle School"
         ],
         "employers": [
-          {
-            "company": "Expedia Group",
-            "start": "2017-03-01",
-            "end": null
-          },
-          {
-            "company": "Columbia University Mailman School of Public Health",
-            "start": "2012-01-01",
-            "end": null
-          },
           {
             "company": "McKinsey & Company",
             "start": "2003-01-01",
@@ -134,13 +124,23 @@
             "end": "2014-08-01"
           },
           {
-            "company": "New York University",
-            "start": "2010-01-01",
+            "company": "Clinton Foundation",
+            "start": "2011-01-01",
             "end": null
           },
           {
-            "company": "Clinton Foundation",
-            "start": "2011-01-01",
+            "company": "Expedia Group",
+            "start": "2017-03-01",
+            "end": null
+          },
+          {
+            "company": "Columbia University Mailman School of Public Health",
+            "start": "2012-01-01",
+            "end": null
+          },
+          {
+            "company": "New York University",
+            "start": "2010-01-01",
             "end": null
           }
         ],

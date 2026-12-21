@@ -1,6 +1,6 @@
 {
   "ticker": "BIDU",
-  "fetchedAt": "2026-12-14T21:25:39.533345Z",
+  "fetchedAt": "2026-12-21T12:07:17.468012Z",
   "people": [
     {
       "qid": "Q92985",
@@ -14,11 +14,11 @@
         "birthPlace": "Yangquan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robin%20Li%20%282020%29.png",
         "occupations": [
-          "software engineer",
-          "businessperson",
           "inventor",
           "computer scientist",
+          "software engineer",
           "entrepreneur",
+          "businessperson",
           "software developer"
         ],
         "education": [

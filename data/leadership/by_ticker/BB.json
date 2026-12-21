@@ -1,6 +1,6 @@
 {
   "ticker": "BB",
-  "fetchedAt": "2026-12-14T21:25:39.533141Z",
+  "fetchedAt": "2026-12-21T12:07:17.467539Z",
   "people": [
     {
       "qid": "Q6256206",
@@ -25,11 +25,6 @@
         ],
         "employers": [
           {
-            "company": "Siemens Nixdorf Informationssysteme",
-            "start": "1995-01-01",
-            "end": "1997-01-01"
-          },
-          {
             "company": "BlackBerry",
             "start": "2013-11-01",
             "end": null
@@ -43,6 +38,11 @@
             "company": "Unisys",
             "start": "1979-01-01",
             "end": "1991-01-01"
+          },
+          {
+            "company": "Siemens Nixdorf Informationssysteme",
+            "start": "1995-01-01",
+            "end": "1997-01-01"
           }
         ],
         "positions": []
