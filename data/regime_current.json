@@ -24,8 +24,8 @@
   },
   "current_probabilities": {
     "expansion": 0.1084,
-    "risk_on_melt_up": 0.0069,
-    "inflation_shock": 0.0211,
+    "risk_on_melt_up": 0.007,
+    "inflation_shock": 0.021,
     "recession_fear": 0.0117,
     "risk_off": 0.1142,
     "neutral": 0.7377
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-24T18:10:11+00:00",
+  "computed_at": "2026-12-24T18:25:10+00:00",
   "inputs_complete": true
 }
