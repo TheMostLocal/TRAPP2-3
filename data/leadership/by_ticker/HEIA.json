@@ -1,6 +1,6 @@
 {
   "ticker": "HEIA",
-  "fetchedAt": "2026-12-21T13:20:14.401155Z",
+  "fetchedAt": "2026-12-28T14:32:07.096192Z",
   "people": [
     {
       "qid": "Q4457610",
@@ -58,9 +58,9 @@
         "birthPlace": "Amsterdam",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Freddy%20Heineken%201987.jpg",
         "occupations": [
+          "entrepreneur",
           "businessperson",
-          "stockbroker",
-          "entrepreneur"
+          "stockbroker"
         ],
         "education": [],
         "employers": [
@@ -93,9 +93,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gerard%20Adriaan%20Heineken.jpg",
         "occupations": [
           "brewer",
-          "merchant",
           "collector",
-          "entrepreneur"
+          "entrepreneur",
+          "merchant"
         ],
         "education": [],
         "employers": [

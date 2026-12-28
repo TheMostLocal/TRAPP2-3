@@ -5,13 +5,13 @@
   "birthPlace": "Mumbai",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Subra%20Suresh%2C%20Director%20of%20the%20National%20Science%20Foundation.jpg",
   "occupations": [
-    "engineer",
-    "university teacher"
+    "university teacher",
+    "engineer"
   ],
   "education": [
+    "Massachusetts Institute of Technology",
     "Iowa State University",
-    "Indian Institute of Technology Madras",
-    "Massachusetts Institute of Technology"
+    "Indian Institute of Technology Madras"
   ],
   "employers": [
     {
