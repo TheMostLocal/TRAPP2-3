@@ -14,11 +14,6 @@
   ],
   "employers": [
     {
-      "company": "Bank of America",
-      "start": "2004-01-01",
-      "end": "2009-01-01"
-    },
-    {
       "company": "Credit Suisse",
       "start": "2000-01-01",
       "end": "2001-01-01"
@@ -27,6 +22,11 @@
       "company": "Deutsche Bank",
       "start": "2002-01-01",
       "end": "2004-01-01"
+    },
+    {
+      "company": "Bank of America",
+      "start": "2004-01-01",
+      "end": "2009-01-01"
     },
     {
       "company": "Fannie Mae",

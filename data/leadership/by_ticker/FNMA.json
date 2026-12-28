@@ -1,6 +1,6 @@
 {
   "ticker": "FNMA",
-  "fetchedAt": "2026-12-21T12:07:17.478037Z",
+  "fetchedAt": "2026-12-28T13:36:45.762922Z",
   "people": [
     {
       "qid": "Q18085292",
@@ -23,11 +23,6 @@
         ],
         "employers": [
           {
-            "company": "Bank of America",
-            "start": "2004-01-01",
-            "end": "2009-01-01"
-          },
-          {
             "company": "Credit Suisse",
             "start": "2000-01-01",
             "end": "2001-01-01"
@@ -36,6 +31,11 @@
             "company": "Deutsche Bank",
             "start": "2002-01-01",
             "end": "2004-01-01"
+          },
+          {
+            "company": "Bank of America",
+            "start": "2004-01-01",
+            "end": "2009-01-01"
           },
           {
             "company": "Fannie Mae",
@@ -174,8 +174,8 @@
           "economist"
         ],
         "education": [
-          "University of Manchester",
           "Massachusetts Institute of Technology",
+          "University of Manchester",
           "University of Oxford"
         ],
         "employers": [
@@ -217,9 +217,9 @@
         "birthPlace": "Wichita",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheila%20Bair%20-%20PopTech%202012%20%28cropped%29.jpg",
         "occupations": [
+          "politician",
           "university teacher",
           "economist",
-          "politician",
           "businessperson",
           "lawyer"
         ],
@@ -289,8 +289,8 @@
         ],
         "education": [
           "College of Europe",
-          "London School of Economics and Political Science",
-          "Yale University"
+          "Yale University",
+          "London School of Economics and Political Science"
         ],
         "employers": [],
         "positions": []
@@ -334,9 +334,9 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
           "John F. Kennedy School of Government",
-          "University of Oxford"
+          "University of Oxford",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -421,8 +421,8 @@
           "businessperson"
         ],
         "education": [
-          "Princeton University",
-          "Stanford University"
+          "Stanford University",
+          "Princeton University"
         ],
         "employers": [
           {
@@ -477,8 +477,8 @@
         "image": null,
         "occupations": [
           "university teacher",
-          "law professor",
-          "jurist"
+          "jurist",
+          "law professor"
         ],
         "education": [],
         "employers": [],

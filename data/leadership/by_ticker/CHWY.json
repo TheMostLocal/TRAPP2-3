@@ -1,6 +1,6 @@
 {
   "ticker": "CHWY",
-  "fetchedAt": "2026-12-21T12:07:17.471330Z",
+  "fetchedAt": "2026-12-28T13:36:45.760756Z",
   "people": [
     {
       "qid": "Q99691919",
@@ -43,16 +43,11 @@
         "birthPlace": "Montreal",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ryan%20Cohen%202019.jpg",
         "occupations": [
-          "business executive",
-          "entrepreneur"
+          "entrepreneur",
+          "business executive"
         ],
         "education": [],
         "employers": [
-          {
-            "company": "GameStop",
-            "start": "2021-01-01",
-            "end": null
-          },
           {
             "company": "Chewy",
             "start": "2011-01-01",

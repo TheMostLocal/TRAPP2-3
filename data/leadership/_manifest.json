@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T15:54:42.620276Z",
+  "generatedAt": "2026-12-28T13:36:45.769841Z",
   "totalPeople": 145,
   "totalTickers": 44,
-  "lastRangeFilter": "N-Z",
-  "thisRunPeople": 49,
-  "thisRunTickers": 108,
+  "lastRangeFilter": "A-G",
+  "thisRunPeople": 66,
+  "thisRunTickers": 85,
   "index": [
     {
       "qid": "Q370191",
@@ -196,7 +196,7 @@
         "CHWY"
       ],
       "positionsCount": 0,
-      "employersCount": 2
+      "employersCount": 1
     },
     {
       "qid": "Q55259271",
