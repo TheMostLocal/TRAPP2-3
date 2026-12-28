@@ -1,6 +1,6 @@
 {
   "ticker": "RIO",
-  "fetchedAt": "2026-12-21T15:54:42.612015Z",
+  "fetchedAt": "2026-12-28T17:02:40.061587Z",
   "people": [
     {
       "qid": "Q23416859",
@@ -71,8 +71,8 @@
         "birthPlace": "Cape Town",
         "image": null,
         "occupations": [
-          "manager",
-          "entrepreneur"
+          "entrepreneur",
+          "manager"
         ],
         "education": [
           "Stellenbosch University"
@@ -118,9 +118,9 @@
         "occupations": [
           "anatomist",
           "diplomat",
-          "military officer",
+          "physician",
           "politician",
-          "physician"
+          "military officer"
         ],
         "education": [
           "University of Edinburgh",
