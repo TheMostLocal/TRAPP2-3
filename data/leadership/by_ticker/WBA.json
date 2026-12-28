@@ -1,6 +1,6 @@
 {
   "ticker": "WBA",
-  "fetchedAt": "2026-12-21T15:54:42.614960Z",
+  "fetchedAt": "2026-12-28T17:02:40.070177Z",
   "people": [
     {
       "qid": "Q3497982",
@@ -14,10 +14,10 @@
         "birthPlace": "Pescara",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
         "occupations": [
-          "engineer",
-          "chief executive officer",
+          "businessperson",
           "entrepreneur",
-          "businessperson"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
           "Polytechnic University of Milan"
@@ -166,8 +166,8 @@
           "businessperson"
         ],
         "education": [
-          "University of Arkansas",
-          "Harvard University"
+          "Harvard University",
+          "University of Arkansas"
         ],
         "employers": [],
         "positions": []
@@ -226,8 +226,8 @@
         "birthPlace": "Detroit",
         "image": null,
         "occupations": [
-          "chemist",
-          "businessperson"
+          "businessperson",
+          "chemist"
         ],
         "education": [
           "Spelman College",
@@ -318,10 +318,10 @@
         "birthPlace": "Pescara",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
         "occupations": [
-          "engineer",
-          "chief executive officer",
+          "businessperson",
           "entrepreneur",
-          "businessperson"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
           "Polytechnic University of Milan"
@@ -383,8 +383,8 @@
           "Northfield Mount Hermon School",
           "University of Chicago Laboratory Schools",
           "University of Michigan Law School",
-          "University of Michigan",
-          "Stanford University"
+          "Stanford University",
+          "University of Michigan"
         ],
         "employers": [],
         "positions": [
