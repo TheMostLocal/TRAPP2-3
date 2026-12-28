@@ -1,6 +1,6 @@
 {
   "ticker": "HP",
-  "fetchedAt": "2026-12-21T13:20:14.402240Z",
+  "fetchedAt": "2026-12-28T14:32:07.097420Z",
   "people": [
     {
       "qid": "Q73185799",
@@ -40,8 +40,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "The Wharton School"
+          "The Wharton School",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -177,8 +177,8 @@
           "banker"
         ],
         "education": [
-          "Harvard University",
-          "Radcliffe College"
+          "Radcliffe College",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [
@@ -204,8 +204,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Princeton University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Princeton University"
         ],
         "employers": [],
         "positions": []
@@ -314,13 +314,13 @@
         "birthPlace": "Mumbai",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Subra%20Suresh%2C%20Director%20of%20the%20National%20Science%20Foundation.jpg",
         "occupations": [
-          "engineer",
-          "university teacher"
+          "university teacher",
+          "engineer"
         ],
         "education": [
+          "Massachusetts Institute of Technology",
           "Iowa State University",
-          "Indian Institute of Technology Madras",
-          "Massachusetts Institute of Technology"
+          "Indian Institute of Technology Madras"
         ],
         "employers": [
           {
@@ -359,9 +359,9 @@
         "birthPlace": "Pueblo",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David-Packard-DepSecDef.jpg",
         "occupations": [
-          "engineer",
           "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "engineer"
         ],
         "education": [
           "Stanford University",
