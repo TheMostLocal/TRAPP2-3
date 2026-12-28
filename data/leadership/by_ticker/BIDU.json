@@ -1,6 +1,6 @@
 {
   "ticker": "BIDU",
-  "fetchedAt": "2026-12-21T12:07:17.468012Z",
+  "fetchedAt": "2026-12-28T13:36:45.759900Z",
   "people": [
     {
       "qid": "Q92985",
@@ -14,12 +14,12 @@
         "birthPlace": "Yangquan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robin%20Li%20%282020%29.png",
         "occupations": [
-          "inventor",
-          "computer scientist",
           "software engineer",
-          "entrepreneur",
+          "inventor",
+          "software developer",
           "businessperson",
-          "software developer"
+          "entrepreneur",
+          "computer scientist"
         ],
         "education": [
           "University at Buffalo",

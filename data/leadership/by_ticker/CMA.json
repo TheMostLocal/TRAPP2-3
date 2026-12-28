@@ -1,6 +1,6 @@
 {
   "ticker": "CMA",
-  "fetchedAt": "2026-12-21T12:07:17.471784Z",
+  "fetchedAt": "2026-12-28T13:36:45.760894Z",
   "people": [
     {
       "qid": "Q55259271",
@@ -108,12 +108,12 @@
         "birthPlace": "Hamilton",
         "image": null,
         "occupations": [
-          "physician",
-          "journalist"
+          "journalist",
+          "physician"
         ],
         "education": [
-          "University of Edinburgh",
-          "University of Sydney"
+          "University of Sydney",
+          "University of Edinburgh"
         ],
         "employers": [
           {
@@ -144,8 +144,8 @@
         "birthPlace": "Upper Canada",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wm%20Canniff.jpg",
         "occupations": [
-          "surgeon",
-          "historian"
+          "historian",
+          "surgeon"
         ],
         "education": [
           "New York University"
@@ -233,8 +233,8 @@
         "birthPlace": "Quebec City",
         "image": null,
         "occupations": [
-          "university teacher",
-          "physician"
+          "physician",
+          "university teacher"
         ],
         "education": [
           "McGill University"
@@ -255,9 +255,9 @@
         "birthPlace": "Winnipeg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/F%20Gigi%20Osler%2C%20Canadian%20Medical%20Association.jpg",
         "occupations": [
+          "surgeon",
           "university teacher",
-          "physician",
-          "surgeon"
+          "physician"
         ],
         "education": [
           "University of Manitoba"
@@ -291,8 +291,8 @@
         "birthPlace": "Montreal",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Gingras%20DHC%20006%20000027.jpg",
         "occupations": [
-          "neurosurgeon",
-          "physician"
+          "physician",
+          "neurosurgeon"
         ],
         "education": [
           "Universit\u00e9 de Montr\u00e9al"
@@ -466,10 +466,10 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/William%20Hales%20Hingston%201867.jpg",
         "occupations": [
           "banker",
-          "surgeon",
           "politician",
-          "physician",
-          "writer"
+          "surgeon",
+          "writer",
+          "physician"
         ],
         "education": [
           "McGill University"
@@ -591,11 +591,11 @@
         "birthPlace": "Harbour Grace",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20George%20Roddick.png",
         "occupations": [
-          "surgeon",
+          "physician",
           "university teacher",
+          "surgeon",
           "politician",
-          "dean",
-          "physician"
+          "dean"
         ],
         "education": [
           "Nova Scotia Teachers College",
@@ -643,9 +643,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chas%20Tupper%20-%20GG%20Bain.jpg",
         "occupations": [
           "diplomat",
-          "politician",
+          "physician",
           "lawyer",
-          "physician"
+          "politician"
         ],
         "education": [
           "University of Edinburgh Medical School"
