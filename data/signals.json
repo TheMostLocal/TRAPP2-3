@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-29T18:55:06.793041Z",
+  "updatedAt": "2026-12-29T19:10:06.847721Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
@@ -34,14 +34,14 @@
       }
     },
     "valuation": {
-      "raw": -0.14827818898366046,
+      "raw": -0.14898374229695993,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
-        "spy_pe": 22.35,
+        "spy_pe": 22.36,
         "earnings_yield": 0.0447,
         "real_10y": 0.0131,
-        "fed_model_spread": 0.0317
+        "fed_model_spread": 0.0316
       }
     },
     "trend": {
