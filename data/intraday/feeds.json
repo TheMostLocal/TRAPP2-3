@@ -5,8 +5,8 @@
  ],
  "inputs": {
   "bars": {
-   "at": "2026-12-30T22:40:15Z",
-   "eligibleFirst": 230,
+   "at": "2026-12-30T22:55:17Z",
+   "eligibleFirst": 231,
    "errors": {},
    "fellBack": false,
    "maxAgeMin": 20,
@@ -25,14 +25,14 @@
     "yahoo": {}
    },
    "served": {
-    "alpaca": 221,
+    "alpaca": 222,
     "yahoo": 38
    },
-   "wanted": 284
+   "wanted": 285
   },
   "quotes": {
-   "at": "2026-12-30T22:40:05Z",
-   "eligibleFirst": 230,
+   "at": "2026-12-30T22:55:07Z",
+   "eligibleFirst": 231,
    "errors": {},
    "fellBack": false,
    "maxAgeMin": 20,
@@ -51,10 +51,10 @@
     "yahoo": {}
    },
    "served": {
-    "alpaca": 222,
+    "alpaca": 223,
     "yahoo": 43
    },
-   "wanted": 288
+   "wanted": 289
   }
  }
 }
