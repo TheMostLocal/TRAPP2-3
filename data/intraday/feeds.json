@@ -5,12 +5,12 @@
  ],
  "inputs": {
   "bars": {
-   "at": "2026-12-30T11:40:25Z",
+   "at": "2026-12-30T11:55:26Z",
    "eligibleFirst": 230,
    "errors": {},
    "fellBack": false,
    "maxAgeMin": 20,
-   "missing": 127,
+   "missing": 124,
    "notes": {},
    "order": [
     "alpaca",
@@ -25,18 +25,18 @@
     "yahoo": {}
    },
    "served": {
-    "alpaca": 96,
+    "alpaca": 99,
     "yahoo": 61
    },
    "wanted": 284
   },
   "quotes": {
-   "at": "2026-12-30T11:40:10Z",
+   "at": "2026-12-30T11:55:11Z",
    "eligibleFirst": 230,
    "errors": {},
    "fellBack": false,
    "maxAgeMin": 20,
-   "missing": 3,
+   "missing": 5,
    "notes": {},
    "order": [
     "alpaca",
@@ -52,7 +52,7 @@
    },
    "served": {
     "alpaca": 224,
-    "yahoo": 61
+    "yahoo": 59
    },
    "wanted": 288
   }
