@@ -31,12 +31,12 @@
    "wanted": 284
   },
   "quotes": {
-   "at": "2026-12-30T14:25:07Z",
+   "at": "2026-12-30T14:31:20Z",
    "eligibleFirst": 230,
    "errors": {},
    "fellBack": false,
    "maxAgeMin": 20,
-   "missing": 3,
+   "missing": 6,
    "notes": {},
    "order": [
     "alpaca",
@@ -52,7 +52,7 @@
    },
    "served": {
     "alpaca": 224,
-    "yahoo": 61
+    "yahoo": 58
    },
    "wanted": 288
   }
