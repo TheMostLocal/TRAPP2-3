@@ -5,33 +5,7 @@
  ],
  "inputs": {
   "bars": {
-   "at": "2026-12-30T14:55:16Z",
-   "eligibleFirst": 230,
-   "errors": {},
-   "fellBack": false,
-   "maxAgeMin": 20,
-   "missing": 7,
-   "notes": {},
-   "order": [
-    "alpaca",
-    "yahoo"
-   ],
-   "providers": {
-    "alpaca": {
-     "latest": "iex",
-     "plan": "free",
-     "sipDelayMin": 16
-    },
-    "yahoo": {}
-   },
-   "served": {
-    "alpaca": 221,
-    "yahoo": 56
-   },
-   "wanted": 284
-  },
-  "quotes": {
-   "at": "2026-12-30T14:55:09Z",
+   "at": "2026-12-30T15:10:19Z",
    "eligibleFirst": 230,
    "errors": {},
    "fellBack": false,
@@ -51,8 +25,34 @@
     "yahoo": {}
    },
    "served": {
+    "alpaca": 221,
+    "yahoo": 60
+   },
+   "wanted": 284
+  },
+  "quotes": {
+   "at": "2026-12-30T15:10:11Z",
+   "eligibleFirst": 230,
+   "errors": {},
+   "fellBack": false,
+   "maxAgeMin": 20,
+   "missing": 1,
+   "notes": {},
+   "order": [
+    "alpaca",
+    "yahoo"
+   ],
+   "providers": {
+    "alpaca": {
+     "latest": "iex",
+     "plan": "free",
+     "sipDelayMin": 16
+    },
+    "yahoo": {}
+   },
+   "served": {
     "alpaca": 224,
-    "yahoo": 61
+    "yahoo": 63
    },
    "wanted": 288
   }
