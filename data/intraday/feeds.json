@@ -5,12 +5,12 @@
  ],
  "inputs": {
   "bars": {
-   "at": "2026-12-31T16:25:16Z",
+   "at": "2026-12-31T16:40:15Z",
    "eligibleFirst": 231,
    "errors": {},
    "fellBack": false,
    "maxAgeMin": 20,
-   "missing": 25,
+   "missing": 24,
    "notes": {},
    "order": [
     "alpaca",
@@ -26,12 +26,12 @@
    },
    "served": {
     "alpaca": 221,
-    "yahoo": 39
+    "yahoo": 40
    },
    "wanted": 285
   },
   "quotes": {
-   "at": "2026-12-31T16:25:09Z",
+   "at": "2026-12-31T16:40:08Z",
    "eligibleFirst": 231,
    "errors": {},
    "fellBack": false,
