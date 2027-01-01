@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0203,
+    "expansion": 0.0202,
     "risk_on_melt_up": 0.0005,
     "inflation_shock": 0.06,
     "recession_fear": 0.0676,
     "risk_off": 0.2538,
-    "neutral": 0.5979
+    "neutral": 0.5978
   },
   "drivers": [
     {
@@ -94,12 +94,12 @@
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.1724,
-      "btc_pct_from_50dma": -0.0781,
-      "eth_30d_return": -0.039,
+      "btc_30d_return": -0.1727,
+      "btc_pct_from_50dma": -0.0784,
+      "eth_30d_return": -0.0385,
       "n_components": 3
     }
   },
-  "computed_at": "2027-01-01T15:07:41+00:00",
+  "computed_at": "2027-01-01T16:07:42+00:00",
   "inputs_complete": true
 }
