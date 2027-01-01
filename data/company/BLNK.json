@@ -1,8 +1,11 @@
 {
   "ticker": "BLNK",
   "qid": "Q62065645",
-  "fetchedAt": "2026-12-01T20:17:06.897590Z",
+  "fetchedAt": "2027-01-01T10:13:21.323809Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001429764",
   "name": "Blink",
   "description": "electric car charger network in the United States, Uk, Ireland, Greece, Belgium",
   "website": "https://www.blinkcharging.com/",
@@ -17,10 +20,10 @@
   "products": [],
   "countries": [
     {
-      "name": "Ireland"
+      "name": "United Kingdom"
     },
     {
-      "name": "United Kingdom"
+      "name": "Ireland"
     },
     {
       "name": "Greece"

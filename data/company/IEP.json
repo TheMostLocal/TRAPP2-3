@@ -1,23 +1,22 @@
 {
   "ticker": "IEP",
-  "qid": "Q859363",
-  "fetchedAt": "2026-10-04T19:15:40.287928Z",
+  "qid": "Q5985017",
+  "fetchedAt": "2027-01-01T10:09:24.919268Z",
   "source": "wikidata",
-  "name": "Paris Institute of Political Studies",
-  "description": "higher-education institution in Paris, France",
-  "website": "https://www.sciencespo.fr/",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000813762",
+  "name": "Icahn Enterprises",
+  "description": "diversified holding company",
+  "website": "http://www.icahnenterprises.com/",
   "isin": null,
-  "inception": "1872-01-01",
-  "employees": 3280,
-  "industry": "higher education",
-  "headquarters": "Paris",
+  "inception": null,
+  "employees": null,
+  "industry": "conglomerate",
+  "headquarters": "General Motors Building",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "\u00c9mile Boutmy"
-    }
-  ],
+  "founders": [],
   "products": [],
   "countries": []
 }

@@ -1,19 +1,33 @@
 {
   "ticker": "AAP",
-  "qid": "Q98665879",
-  "fetchedAt": "2026-12-01T19:49:09.703467Z",
+  "qid": "Q4686051",
+  "fetchedAt": "2027-01-01T10:05:18.470575Z",
   "source": "wikidata",
-  "name": "Smithsonian American Art and Portrait Gallery Library",
-  "description": "part of the Smithsonian Libraries and Archives, supporting the research of the Smithsonian American Art Museum, the National Portrait Gallery and the Archives of American Art",
-  "website": "https://library.si.edu/libraries/american-art-and-portrait-gallery",
-  "isin": null,
-  "inception": "1920-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001158449",
+  "name": "Advance Auto Parts",
+  "description": "retailer of aftermarket automotive parts",
+  "website": "https://shop.advanceautoparts.com/",
+  "isin": "US00751Y1064",
+  "inception": "1932-01-01",
   "employees": null,
   "industry": null,
-  "headquarters": null,
+  "headquarters": "Roanoke",
   "executives": [],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Arthur Taubman"
+    }
+  ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "Canada"
+    },
+    {
+      "name": "United States"
+    }
+  ]
 }

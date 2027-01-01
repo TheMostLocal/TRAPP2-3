@@ -1,19 +1,13 @@
 {
   "ticker": "SAVA",
-  "qid": "Q3474474",
-  "fetchedAt": "2026-10-04T21:46:20.824332Z",
+  "fetchedAt": "2027-01-01T10:11:43.478275Z",
   "source": "wikidata",
-  "name": "Savannah State University",
-  "description": "historically-black public university in Savannah, Georgia, United States",
-  "website": "https://www.savannahstate.edu/",
-  "isin": null,
-  "inception": "1890-01-01",
-  "employees": 513,
-  "industry": null,
-  "headquarters": "Savannah",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q111982872",
+    "name": "Cassava Sciences",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

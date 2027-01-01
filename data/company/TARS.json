@@ -1,19 +1,7 @@
 {
   "ticker": "TARS",
-  "qid": "Q12741862",
-  "fetchedAt": "2026-10-04T21:49:25.324271Z",
+  "fetchedAt": "2027-01-01T10:12:19.431543Z",
   "source": "wikidata",
-  "name": "TARS",
-  "description": "Romanian-Soviet airline",
-  "website": null,
-  "isin": null,
-  "inception": "1945-08-08",
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null
 }

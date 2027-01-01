@@ -1,8 +1,11 @@
 {
   "ticker": "ENVX",
   "qid": "Q124624329",
-  "fetchedAt": "2026-10-04T18:54:41.558320Z",
+  "fetchedAt": "2027-01-01T10:13:36.060750Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001828318",
   "name": "Enovix Corporation",
   "description": "battery technology company",
   "website": "https://www.enovix.com/",

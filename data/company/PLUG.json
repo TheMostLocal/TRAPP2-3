@@ -1,8 +1,11 @@
 {
   "ticker": "PLUG",
   "qid": "Q7205253",
-  "fetchedAt": "2026-10-04T21:42:53.518828Z",
+  "fetchedAt": "2027-01-01T10:15:36.357378Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001093691",
   "name": "Plug Power",
   "description": "American company",
   "website": "https://www.plugpower.com/",

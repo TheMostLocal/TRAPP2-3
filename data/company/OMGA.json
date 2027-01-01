@@ -1,19 +1,13 @@
 {
   "ticker": "OMGA",
-  "qid": "Q124130142",
-  "fetchedAt": "2026-10-04T21:39:50.394229Z",
+  "fetchedAt": "2027-01-01T10:10:59.706001Z",
   "source": "wikidata",
-  "name": "Omega Therapeutics",
-  "description": "biotechnology company",
-  "website": "https://omegatherapeutics.com/",
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": "pharmaceutical industry",
-  "headquarters": "Cambridge",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q124130142",
+    "name": "Omega Therapeutics",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

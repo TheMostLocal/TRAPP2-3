@@ -1,22 +1,20 @@
 {
   "ticker": "MSTR",
   "qid": "Q1192211",
-  "fetchedAt": "2026-10-04T21:36:10.694486Z",
+  "fetchedAt": "2027-01-01T10:14:29.634845Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001050446",
   "name": "Strategy",
   "description": "American technology company",
   "website": "https://www.microstrategy.com/",
   "isin": "US5949724083",
   "inception": "1989-01-01",
   "employees": 1539,
-  "industry": "software industry",
+  "industry": "data visualization",
   "headquarters": "Tysons",
-  "executives": [
-    {
-      "name": "Michael J. Saylor",
-      "role": "Chief Executive Officer"
-    }
-  ],
+  "executives": [],
   "board": [],
   "founders": [
     {
@@ -28,13 +26,13 @@
   ],
   "products": [
     {
+      "name": "mobile app"
+    },
+    {
       "name": "data analysis software"
     },
     {
       "name": "business intelligence software"
-    },
-    {
-      "name": "mobile app"
     },
     {
       "name": "computer program"

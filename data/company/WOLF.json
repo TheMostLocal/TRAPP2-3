@@ -1,8 +1,11 @@
 {
   "ticker": "WOLF",
   "qid": "Q5183828",
-  "fetchedAt": "2026-10-04T21:51:50.573029Z",
+  "fetchedAt": "2027-01-01T10:16:06.974158Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000895419",
   "name": "Wolfspeed",
   "description": "manufacturer of wide bandgap semiconductors, focused on silicon carbide and gallium nitride materials",
   "website": "https://www.wolfspeed.com/",

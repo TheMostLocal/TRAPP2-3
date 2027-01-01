@@ -1,8 +1,11 @@
 {
   "ticker": "BTDR",
   "qid": "Q133042901",
-  "fetchedAt": "2026-12-01T20:18:21.433243Z",
+  "fetchedAt": "2027-01-01T10:13:25.345095Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001899123",
   "name": "Bitdeer",
   "description": "Singapore-based cryptocurrency mining and AI cloud infrastructure company",
   "website": "https://www.bitdeer.com",

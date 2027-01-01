@@ -1,8 +1,11 @@
 {
   "ticker": "VRSN",
   "qid": "Q734338",
-  "fetchedAt": "2026-10-04T21:51:14.589805Z",
+  "fetchedAt": "2027-01-01T10:16:05.023148Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001014473",
   "name": "Verisign",
   "description": "American Internet company",
   "website": "https://www.verisign.com",

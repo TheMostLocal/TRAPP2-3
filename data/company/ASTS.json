@@ -1,8 +1,11 @@
 {
   "ticker": "ASTS",
   "qid": "Q112659289",
-  "fetchedAt": "2026-12-01T20:05:06.427044Z",
+  "fetchedAt": "2027-01-01T10:13:09.574692Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001780312",
   "name": "AST SpaceMobile",
   "description": "American satellite manufacturer",
   "website": "https://ast-science.com/",

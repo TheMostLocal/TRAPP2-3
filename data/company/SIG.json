@@ -1,19 +1,26 @@
 {
   "ticker": "SIG",
-  "qid": "Q7512351",
-  "fetchedAt": "2026-10-04T21:47:04.595633Z",
+  "qid": "Q7512923",
+  "fetchedAt": "2027-01-01T10:11:55.145308Z",
   "source": "wikidata",
-  "name": "Sigma Healthcare Limited",
-  "description": "Australian business",
-  "website": "http://www.sigmaco.com.au/",
-  "isin": "AU000000SIG5",
-  "inception": "1912-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000832988",
+  "name": "Signet Jewelers Limited",
+  "description": "jewellery retailer",
+  "website": "https://www.signetjewelers.com/",
+  "isin": "BMG812761002",
+  "inception": "1949-01-01",
   "employees": null,
   "industry": "retail",
-  "headquarters": null,
+  "headquarters": "Fairlawn",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "jewelry"
+    }
+  ],
   "countries": []
 }

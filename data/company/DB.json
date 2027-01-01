@@ -1,40 +1,48 @@
 {
   "ticker": "DB",
-  "qid": "Q9322",
-  "fetchedAt": "2026-12-01T20:36:51.802255Z",
+  "qid": "Q66048",
+  "fetchedAt": "2027-01-01T10:06:52.795266Z",
   "source": "wikidata",
-  "name": "Deutsche Bahn",
-  "description": "German logistics company",
-  "website": "https://www.deutschebahn.com/",
-  "isin": null,
-  "inception": "1994-01-01",
-  "employees": 336990,
-  "industry": "rail transport",
-  "headquarters": "BahnTower",
-  "executives": [],
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001159508",
+  "name": "Deutsche Bank",
+  "description": "German global banking and financial services company",
+  "website": "https://www.db.com",
+  "isin": "DE0005140008",
+  "inception": "1870-03-10",
+  "employees": 90130,
+  "industry": "financial service activities, except insurance and pension funding",
+  "headquarters": "Frankfurt",
+  "executives": [
+    {
+      "name": "Christian Sewing",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [
     {
-      "name": "Bernhard Osburg",
+      "name": "Christian Sewing",
       "role": "Board Member"
     },
     {
-      "name": "Daniela Gerd tom Markotten",
+      "name": "Bernd Leukert",
       "role": "Board Member"
     },
     {
-      "name": "Michael Peterson",
+      "name": "Karl Theodor Helfferich",
       "role": "Board Member"
     },
     {
-      "name": "Martin Seiler",
+      "name": "Clemens Plassmann",
       "role": "Board Member"
     }
   ],
-  "founders": [],
-  "products": [
+  "founders": [
     {
-      "name": "rail transport"
+      "name": "Ludwig Bamberger"
     }
   ],
+  "products": [],
   "countries": []
 }

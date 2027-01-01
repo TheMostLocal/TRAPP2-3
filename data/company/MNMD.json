@@ -1,19 +1,13 @@
 {
   "ticker": "MNMD",
-  "qid": "Q106615428",
-  "fetchedAt": "2026-10-04T21:35:33.904096Z",
+  "fetchedAt": "2027-01-01T10:10:01.378078Z",
   "source": "wikidata",
-  "name": "MindMed",
-  "description": "business",
-  "website": "https://mindmed.co/",
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": "pharmaceutical industry",
-  "headquarters": "New York City",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q106615428",
+    "name": "MindMed",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

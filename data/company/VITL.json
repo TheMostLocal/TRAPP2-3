@@ -1,8 +1,11 @@
 {
   "ticker": "VITL",
   "qid": "Q126870010",
-  "fetchedAt": "2026-10-04T21:51:10.654511Z",
+  "fetchedAt": "2027-01-01T10:16:02.740157Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001579733",
   "name": "Vital Farms",
   "description": "American egg and butter brand",
   "website": "https://vitalfarms.com/",

@@ -1,19 +1,13 @@
 {
   "ticker": "CTLT",
-  "qid": "Q19866242",
-  "fetchedAt": "2026-12-01T20:36:00.838257Z",
+  "fetchedAt": "2027-01-01T10:06:45.551337Z",
   "source": "wikidata",
-  "name": "Catalent Pharma Solutions",
-  "description": "American pharmaceutical company",
-  "website": "http://www.catalent.com",
-  "isin": "US1488061029",
-  "inception": "2007-01-01",
-  "employees": null,
-  "industry": "pharmaceutical industry",
-  "headquarters": "Somerset",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q19866242",
+    "name": "Catalent Pharma Solutions",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

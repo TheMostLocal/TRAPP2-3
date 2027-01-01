@@ -1,47 +1,26 @@
 {
   "ticker": "PENN",
-  "qid": "Q49117",
-  "fetchedAt": "2026-10-04T21:41:21.117753Z",
+  "qid": "Q7163201",
+  "fetchedAt": "2027-01-01T10:11:11.071532Z",
   "source": "wikidata",
-  "name": "University of Pennsylvania",
-  "description": "private research university in Philadelphia, Pennsylvania, United States",
-  "website": "https://upenn.edu",
-  "isin": null,
-  "inception": "1740-11-14",
-  "employees": 19456,
-  "industry": "higher education",
-  "headquarters": "Philadelphia",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000921738",
+  "name": "Penn Entertainment",
+  "description": "American entertainment company and operator of integrated entertainment, sports content, and casino gaming based in Pennsylvania.",
+  "website": "http://www.pngaming.com/",
+  "isin": "US7075691094",
+  "inception": "1972-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Wyomissing",
   "executives": [],
   "board": [],
-  "founders": [
+  "founders": [],
+  "products": [
     {
-      "name": "William Shippen"
-    },
-    {
-      "name": "William Allen"
-    },
-    {
-      "name": "Thomas Lawrence"
-    },
-    {
-      "name": "Tench Francis, Sr."
-    },
-    {
-      "name": "Philip Syng"
-    },
-    {
-      "name": "Benjamin Franklin"
-    },
-    {
-      "name": "James Logan"
-    },
-    {
-      "name": "Phineas Bond"
-    },
-    {
-      "name": "John Inglis"
+      "name": "casino"
     }
   ],
-  "products": [],
   "countries": []
 }

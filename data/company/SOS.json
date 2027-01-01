@@ -1,29 +1,13 @@
 {
   "ticker": "SOS",
-  "qid": "Q135984078",
-  "fetchedAt": "2026-10-04T21:48:09.823236Z",
+  "fetchedAt": "2027-01-01T10:12:06.094142Z",
   "source": "wikidata",
-  "name": "Storage Computer Corporation",
-  "description": "former American technology company",
-  "website": "http://www.storage.com/",
-  "isin": null,
-  "inception": "1991-08-26",
-  "employees": 80,
-  "industry": "computer hardware industry",
-  "headquarters": "Nashua",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [
-    {
-      "name": "direct-attached storage"
-    },
-    {
-      "name": "network-attached storage"
-    },
-    {
-      "name": "storage area network"
-    }
-  ],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q135984078",
+    "name": "Storage Computer Corporation",
+    "how": "listing",
+    "why": "another name ('Storage Computer Corporation' for 'SOS Limited')"
+  }
 }

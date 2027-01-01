@@ -1,19 +1,74 @@
 {
   "ticker": "HLT",
-  "qid": "Q11976595",
-  "fetchedAt": "2026-10-04T19:11:58.676661Z",
+  "qid": "Q1057464",
+  "fetchedAt": "2027-01-01T10:09:16.132696Z",
   "source": "wikidata",
-  "name": "Norwegian School of Leadership and Theology",
-  "description": "school in Stabekk, B\u00e6rum, Norway",
-  "website": "https://hlt.no",
-  "isin": null,
-  "inception": "2008-01-01",
-  "employees": 35,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001585689",
+  "name": "Hilton Worldwide",
+  "description": "American multinational hospitality company",
+  "website": "https://www.hilton.com",
+  "isin": "US43300A2033",
+  "inception": "1919-01-01",
+  "employees": 182000,
+  "industry": "hospitality industry",
+  "headquarters": "McLean",
+  "executives": [
+    {
+      "name": "Christopher J. Nassetta",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Jonathan D. Gray",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [
+    {
+      "name": "Marissa Mayer",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ray Mabus",
+      "role": "Board Member"
+    },
+    {
+      "name": "Melanie Healey",
+      "role": "Board Member"
+    },
+    {
+      "name": "Christopher J. Nassetta",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jonathan D. Gray",
+      "role": "Board Member"
+    },
+    {
+      "name": "Douglas Steenland",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Conrad Hilton"
+    }
+  ],
+  "products": [
+    {
+      "name": "hotel"
+    },
+    {
+      "name": "franchising"
+    },
+    {
+      "name": "resort"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
 }

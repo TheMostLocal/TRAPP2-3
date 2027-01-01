@@ -1,19 +1,13 @@
 {
   "ticker": "B",
-  "qid": "Q2926166",
-  "fetchedAt": "2026-12-01T20:06:21.108396Z",
+  "fetchedAt": "2027-01-01T10:06:01.790903Z",
   "source": "wikidata",
-  "name": "Brooklyn Rapid Transit Company",
-  "description": "former transit holding company in New York City",
-  "website": null,
-  "isin": null,
-  "inception": "1896-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q4861529",
+    "name": "Barnes Group",
+    "how": "listing",
+    "why": "a company of united states; the listing's is canada"
+  }
 }

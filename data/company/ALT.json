@@ -1,23 +1,22 @@
 {
   "ticker": "ALT",
-  "qid": "Q141732730",
-  "fetchedAt": "2026-12-01T19:59:57.458859Z",
+  "qid": "Q30283539",
+  "fetchedAt": "2027-01-01T10:05:31.221626Z",
   "source": "wikidata",
-  "name": "Altitude Group Plc",
-  "description": "British parent company of AIM Smarter and the AimIQ platform",
-  "website": "https://www.altitudeplc.com/",
-  "isin": null,
-  "inception": "2005-01-01",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001326190",
+  "name": "Altimmune, Inc.",
+  "description": "American biopharmaceutical company",
+  "website": "http://altimmune.com/",
+  "isin": "US02155H2004",
+  "inception": "1997-01-01",
   "employees": null,
   "industry": null,
-  "headquarters": null,
+  "headquarters": "Gaithersburg",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Martin Varley"
-    }
-  ],
+  "founders": [],
   "products": [],
   "countries": []
 }

@@ -1,41 +1,22 @@
 {
   "ticker": "RIO",
-  "qid": "Q821293",
-  "fetchedAt": "2026-10-04T21:45:08.235486Z",
+  "qid": "Q10291918",
+  "fetchedAt": "2027-01-01T10:15:44.732553Z",
   "source": "wikidata",
-  "name": "Rio Tinto Group",
-  "description": "Anglo-Australian multinational mining company",
-  "website": "https://www.riotinto.com/",
-  "isin": null,
-  "inception": "1873-01-01",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000863064",
+  "name": "Rio Tinto plc",
+  "description": "British company",
+  "website": null,
+  "isin": "GB0007188757",
+  "inception": null,
   "employees": null,
-  "industry": "mining industry",
-  "headquarters": "Melbourne",
-  "executives": [
-    {
-      "name": "Jean-S\u00e9bastien Jacques",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Simon Thompson",
-      "role": "Chairperson"
-    },
-    {
-      "name": "Jan du Plessis",
-      "role": "Chairperson"
-    }
-  ],
-  "board": [
-    {
-      "name": "Auckland Geddes, 1st Baron Geddes",
-      "role": "Board Member"
-    }
-  ],
+  "industry": null,
+  "headquarters": "London",
+  "executives": [],
+  "board": [],
   "founders": [],
-  "products": [
-    {
-      "name": "chalcopyrite"
-    }
-  ],
+  "products": [],
   "countries": []
 }

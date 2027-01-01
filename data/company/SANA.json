@@ -1,7 +1,22 @@
 {
   "ticker": "SANA",
-  "fetchedAt": "2026-10-04T21:46:05.230740Z",
+  "qid": "Q106301980",
+  "fetchedAt": "2027-01-01T10:18:44.060462Z",
   "source": "wikidata",
-  "_noEntity": true,
-  "name": null
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001770121",
+  "name": "Sana Biotechnology",
+  "description": "biotechnology company",
+  "website": "https://sana.com",
+  "isin": null,
+  "inception": null,
+  "employees": null,
+  "industry": null,
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
 }

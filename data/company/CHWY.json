@@ -1,8 +1,11 @@
 {
   "ticker": "CHWY",
   "qid": "Q28130158",
-  "fetchedAt": "2026-12-01T20:29:40.815329Z",
+  "fetchedAt": "2027-01-01T10:13:27.258962Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001766502",
   "name": "Chewy",
   "description": "internet retailer of pet items",
   "website": "https://www.chewy.com",

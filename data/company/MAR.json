@@ -1,17 +1,25 @@
 {
   "ticker": "MAR",
   "qid": "Q1141173",
-  "fetchedAt": "2026-10-04T21:35:19.319428Z",
+  "fetchedAt": "2027-01-01T10:14:27.703412Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001048286",
   "name": "Marriott International",
   "description": "international hospitality company in Bethesda, Maryland, United States",
-  "website": "https://www.marriott.com.cn/",
+  "website": "https://www.marriott.com/default.mi",
   "isin": "US5719032022",
   "inception": "1993-10-08",
   "employees": null,
   "industry": "tourism industry",
   "headquarters": "Bethesda",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Anthony Capuano",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [
     {
@@ -23,10 +31,10 @@
       "name": "resort"
     },
     {
-      "name": "hotel"
+      "name": "franchising"
     },
     {
-      "name": "franchising"
+      "name": "hotel"
     }
   ],
   "countries": []

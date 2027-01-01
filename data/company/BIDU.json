@@ -1,8 +1,11 @@
 {
   "ticker": "BIDU",
   "qid": "Q14772",
-  "fetchedAt": "2026-12-01T20:13:39.052463Z",
+  "fetchedAt": "2027-01-01T10:13:16.016248Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001329099",
   "name": "Baidu",
   "description": "Chinese web services company",
   "website": "https://www.baidu.com/",

@@ -1,8 +1,11 @@
 {
   "ticker": "LMND",
   "qid": "Q37019245",
-  "fetchedAt": "2026-10-04T21:33:10.507721Z",
+  "fetchedAt": "2027-01-01T10:14:14.346162Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001691421",
   "name": "Lemonade",
   "description": "Insurance company offering renters and homeowners insurance policies for homes, apartments, co-ops and condos",
   "website": "https://www.lemonade.com/",

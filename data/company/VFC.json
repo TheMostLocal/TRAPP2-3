@@ -1,19 +1,31 @@
 {
   "ticker": "VFC",
-  "qid": "Q16481466",
-  "fetchedAt": "2026-10-04T21:50:54.088723Z",
+  "qid": "Q457960",
+  "fetchedAt": "2027-01-01T10:12:33.199092Z",
   "source": "wikidata",
-  "name": "Vietnam Television Film Center",
-  "description": "Vietnamese show and television company, a sub-unit from Vietnam Television",
-  "website": "http://vfc.vtv.vn/",
-  "isin": null,
-  "inception": "1980-09-07",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000103379",
+  "name": "VF Corporation",
+  "description": "American global apparel & footwear company",
+  "website": "https://vfc.com/",
+  "isin": "US9182041080",
+  "inception": "1899-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "Hanoi",
-  "executives": [],
+  "industry": "clothing industry",
+  "headquarters": "Denver",
+  "executives": [
+    {
+      "name": "Bracken Darrell",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "clothing"
+    }
+  ],
   "countries": []
 }

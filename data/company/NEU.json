@@ -1,24 +1,26 @@
 {
   "ticker": "NEU",
-  "qid": "Q37548",
-  "fetchedAt": "2026-10-04T21:37:27.657862Z",
+  "qid": "Q17562023",
+  "fetchedAt": "2027-01-01T10:10:41.177385Z",
   "source": "wikidata",
-  "name": "Northeastern University",
-  "description": "private university in Boston, Massachusetts, USA",
-  "website": "https://www.northeastern.edu/",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001282637",
+  "name": "NewMarket Corporation",
+  "description": "American chemical company",
+  "website": "http://www.newmarket.com/",
   "isin": null,
-  "inception": "1898-01-01",
-  "employees": 1830,
-  "industry": "higher education",
-  "headquarters": "Boston",
-  "executives": [
-    {
-      "name": "Joseph Elias Aoun",
-      "role": "Chairperson"
-    }
-  ],
+  "inception": "1887-01-01",
+  "employees": null,
+  "industry": "chemical industry",
+  "headquarters": "Richmond",
+  "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "petroleum industry"
+    }
+  ],
   "countries": []
 }

@@ -1,19 +1,26 @@
 {
   "ticker": "EQT",
-  "qid": "Q1275733",
-  "fetchedAt": "2026-10-04T18:55:30.317281Z",
+  "qid": "Q5323987",
+  "fetchedAt": "2027-01-01T10:06:58.019180Z",
   "source": "wikidata",
-  "name": "EQT Partners",
-  "description": "Swedish private equity firm",
-  "website": "https://www.eqtgroup.com/",
-  "isin": "SE0012853455",
-  "inception": "1994-01-01",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000033213",
+  "name": "EQT",
+  "description": "American energy company",
+  "website": "https://www.eqt.com",
+  "isin": "US26884L1098",
+  "inception": "1888-01-01",
   "employees": null,
-  "industry": "investment management",
-  "headquarters": "Stockholm",
+  "industry": "petroleum industry",
+  "headquarters": "EQT Plaza",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "petroleum"
+    }
+  ],
   "countries": []
 }

@@ -1,19 +1,13 @@
 {
   "ticker": "ABR",
-  "qid": "Q109626902",
-  "fetchedAt": "2026-12-01T19:50:59.838447Z",
+  "fetchedAt": "2027-01-01T10:05:21.707039Z",
   "source": "wikidata",
-  "name": "AMERICAN PACIFIC BORATES LIMITED",
-  "description": "Australian public company",
-  "website": "https://americanpacificborates.com/",
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q109626902",
+    "name": "AMERICAN PACIFIC BORATES LIMITED",
+    "how": "listing",
+    "why": "a company of australia; the listing's is united states"
+  }
 }

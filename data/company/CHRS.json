@@ -1,23 +1,22 @@
 {
   "ticker": "CHRS",
-  "qid": "Q141592967",
-  "fetchedAt": "2026-12-01T20:26:02.741911Z",
+  "qid": "Q30268854",
+  "fetchedAt": "2027-01-01T10:06:22.666214Z",
   "source": "wikidata",
-  "name": "Cultural Heritage Research Services",
-  "description": "archaeological research and historic preservation firm",
-  "website": "http://chrsinc.com/",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001512762",
+  "name": "Coherus BioSciences (United States)",
+  "description": "company in Redwood City, United States",
+  "website": "http://www.coherus.com/",
   "isin": null,
-  "inception": "1981-01-01",
+  "inception": "2010-01-01",
   "employees": null,
-  "industry": "cultural resources management",
-  "headquarters": null,
+  "industry": null,
+  "headquarters": "Redwood City",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Kenneth Basalik"
-    }
-  ],
+  "founders": [],
   "products": [],
   "countries": []
 }

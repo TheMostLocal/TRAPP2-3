@@ -1,19 +1,81 @@
 {
   "ticker": "TPR",
-  "qid": "Q130556243",
-  "fetchedAt": "2026-10-04T21:49:36.332384Z",
+  "qid": "Q727697",
+  "fetchedAt": "2027-01-01T10:12:23.674475Z",
   "source": "wikidata",
-  "name": "TPR",
-  "description": "Czech company",
-  "website": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001116132",
+  "name": "Coach",
+  "description": "American luxury design house",
+  "website": "https://www.coach.com",
   "isin": null,
-  "inception": "2016-08-30",
+  "inception": "1941-01-01",
   "employees": null,
   "industry": null,
-  "headquarters": null,
+  "headquarters": "New York City",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
-  "countries": []
+  "products": [
+    {
+      "name": "clothing"
+    }
+  ],
+  "countries": [
+    {
+      "name": "India"
+    },
+    {
+      "name": "Kingdom of the Netherlands"
+    },
+    {
+      "name": "Thailand"
+    },
+    {
+      "name": "New Zealand"
+    },
+    {
+      "name": "Australia"
+    },
+    {
+      "name": "Indonesia"
+    },
+    {
+      "name": "Germany"
+    },
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "France"
+    },
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "Austria"
+    },
+    {
+      "name": "Italy"
+    },
+    {
+      "name": "Belgium"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Spain"
+    },
+    {
+      "name": "Republic of Ireland"
+    },
+    {
+      "name": "Japan"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

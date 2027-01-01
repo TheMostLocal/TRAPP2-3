@@ -1,8 +1,11 @@
 {
   "ticker": "ZM",
   "qid": "Q17460900",
-  "fetchedAt": "2026-10-04T21:55:04.817328Z",
+  "fetchedAt": "2027-01-01T10:16:17.190438Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001585521",
   "name": "Zoom Communications",
   "description": "company responsible for the Zoom software",
   "website": "https://www.zoom.com/",

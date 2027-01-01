@@ -1,8 +1,11 @@
 {
   "ticker": "LUNR",
   "qid": "Q60760151",
-  "fetchedAt": "2026-10-04T21:34:14.682872Z",
+  "fetchedAt": "2027-01-01T10:14:23.928990Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001844452",
   "name": "Intuitive Machines",
   "description": "American space products and services company",
   "website": "https://www.intuitivemachines.com/",

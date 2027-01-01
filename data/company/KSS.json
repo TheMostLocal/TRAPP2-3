@@ -1,23 +1,26 @@
 {
   "ticker": "KSS",
-  "qid": "Q3544337",
-  "fetchedAt": "2026-10-04T21:31:37.951695Z",
+  "qid": "Q967265",
+  "fetchedAt": "2027-01-01T10:09:47.226028Z",
   "source": "wikidata",
-  "name": "KSS",
-  "description": "Japanese company",
-  "website": null,
-  "isin": null,
-  "inception": null,
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000885639",
+  "name": "Kohl's",
+  "description": "American department store chain",
+  "website": "http://www.kohls.com/",
+  "isin": "US5002551043",
+  "inception": "1962-01-01",
   "employees": null,
-  "industry": "video game industry",
-  "headquarters": null,
+  "industry": "retail",
+  "headquarters": "Menomonee Falls",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [
+  "products": [],
+  "countries": [
     {
-      "name": "anime"
+      "name": "United States"
     }
-  ],
-  "countries": []
+  ]
 }

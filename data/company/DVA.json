@@ -1,19 +1,26 @@
 {
   "ticker": "DVA",
-  "qid": "Q1204376",
-  "fetchedAt": "2026-10-04T18:54:22.836120Z",
+  "qid": "Q5207184",
+  "fetchedAt": "2027-01-01T10:06:55.438117Z",
   "source": "wikidata",
-  "name": "Deutsche Verlags-Anstalt",
-  "description": "German publisher",
-  "website": "https://www.randomhouse.de/Verlag/DVA/36000.rhd",
-  "isin": null,
-  "inception": "1831-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000927066",
+  "name": "DaVita",
+  "description": "renal dialysis center chain based in the United States",
+  "website": "https://www.davita.com/",
+  "isin": "US23918K1088",
+  "inception": "1994-01-01",
   "employees": null,
-  "industry": "media industry",
-  "headquarters": "Munich",
+  "industry": "health care industry",
+  "headquarters": "Denver",
   "executives": [],
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

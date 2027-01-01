@@ -1,8 +1,11 @@
 {
   "ticker": "BCAB",
   "qid": "Q104480051",
-  "fetchedAt": "2026-12-01T20:13:26.667692Z",
+  "fetchedAt": "2027-01-01T10:13:14.062996Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001826892",
   "name": "BioAtla",
   "description": "company in San Diego, United States",
   "website": "https://www.bioatla.com/",

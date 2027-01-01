@@ -1,8 +1,11 @@
 {
   "ticker": "RH",
   "qid": "Q7316207",
-  "fetchedAt": "2026-10-04T21:45:01.623038Z",
+  "fetchedAt": "2027-01-01T10:15:41.503954Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001528849",
   "name": "Restoration Hardware",
   "description": "American home-furnishings company",
   "website": "https://rh.com/",
@@ -15,5 +18,12 @@
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

@@ -1,8 +1,11 @@
 {
   "ticker": "DLTR",
   "qid": "Q5289230",
-  "fetchedAt": "2026-10-04T18:53:09.827040Z",
+  "fetchedAt": "2027-01-01T10:13:31.455074Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000935703",
   "name": "Dollar Tree",
   "description": "chain of low cost retail stores in North America",
   "website": "https://www.dollartree.com/",
@@ -24,5 +27,12 @@
     }
   ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

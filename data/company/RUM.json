@@ -1,19 +1,13 @@
 {
   "ticker": "RUM",
-  "qid": "Q7896177",
-  "fetchedAt": "2026-10-04T21:45:26.553826Z",
+  "fetchedAt": "2027-01-01T10:11:41.471442Z",
   "source": "wikidata",
-  "name": "University of Puerto Rico at Mayaguez",
-  "description": "state university located in the city of Mayag\u00fcez, Puerto Rico",
-  "website": "http://www.uprm.edu",
-  "isin": null,
-  "inception": "1911-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q104765127",
+    "name": "Rumble",
+    "how": "listing",
+    "why": "another name ('Rumble' for 'RUM Group Inc.')"
+  }
 }

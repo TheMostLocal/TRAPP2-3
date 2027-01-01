@@ -1,19 +1,7 @@
 {
   "ticker": "NUWE",
-  "qid": "Q4315125",
-  "fetchedAt": "2026-10-04T21:38:57.766838Z",
+  "fetchedAt": "2027-01-01T10:10:51.361142Z",
   "source": "wikidata",
-  "name": "National University of Water and Environmental Engineering",
-  "description": "university in Rivne, Ukraine",
-  "website": "https://nuwm.edu.ua/",
-  "isin": null,
-  "inception": "1915-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null
 }

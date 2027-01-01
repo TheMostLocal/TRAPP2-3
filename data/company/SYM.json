@@ -1,23 +1,22 @@
 {
   "ticker": "SYM",
-  "qid": "Q534944",
-  "fetchedAt": "2026-10-04T21:49:14.569667Z",
+  "qid": "Q112892574",
+  "fetchedAt": "2027-01-01T10:12:14.270339Z",
   "source": "wikidata",
-  "name": "SYM",
-  "description": "Motorcycle company",
-  "website": "https://tw.sym-global.com/",
-  "isin": null,
-  "inception": "1954-01-01",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001837240",
+  "name": "Symbotic",
+  "description": "American warehouse automation company",
+  "website": "https://symbotic.com/",
+  "isin": "US87151X1019",
+  "inception": null,
   "employees": null,
-  "industry": null,
-  "headquarters": "Hsinchu City",
+  "industry": "robotics",
+  "headquarters": null,
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [
-    {
-      "name": "motorcycle"
-    }
-  ],
+  "products": [],
   "countries": []
 }

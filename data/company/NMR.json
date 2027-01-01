@@ -1,19 +1,31 @@
 {
   "ticker": "NMR",
-  "qid": "Q658089",
-  "fetchedAt": "2026-10-04T21:38:14.870407Z",
+  "qid": "Q1295105",
+  "fetchedAt": "2027-01-01T10:14:35.551315Z",
   "source": "wikidata",
-  "name": "Nomura Group",
-  "description": "company",
-  "website": "http://www.nomura.com",
-  "isin": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001163653",
+  "name": "Nomura Holdings",
+  "description": "financial holding company",
+  "website": "https://www.nomura.com/",
+  "isin": "JP3762600009",
   "inception": "1925-01-01",
   "employees": null,
-  "industry": null,
+  "industry": "financial sector",
   "headquarters": "Tokyo",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Kentaro Okuda",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "financial services"
+    }
+  ],
   "countries": []
 }

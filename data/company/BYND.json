@@ -1,19 +1,72 @@
 {
   "ticker": "BYND",
-  "qid": "Q4854535",
-  "fetchedAt": "2026-12-01T20:18:55.596948Z",
+  "qid": "Q18205509",
+  "fetchedAt": "2027-01-01T10:06:13.090390Z",
   "source": "wikidata",
-  "name": "Banderitsa hut",
-  "description": "Hut in Bulgaria",
-  "website": null,
-  "isin": null,
-  "inception": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001655210",
+  "name": "Beyond Meat",
+  "description": "Los Angeles-based producer of plant-based meat",
+  "website": "https://beyondmeat.com/",
+  "isin": "US08862E1091",
+  "inception": "2009-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
+  "industry": "food industry",
+  "headquarters": "El Segundo",
+  "executives": [
+    {
+      "name": "Ethan Brown",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Kathy N. Waller",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ethan Brown",
+      "role": "Board Member"
+    },
+    {
+      "name": "Seth Goldman",
+      "role": "Board Member"
+    },
+    {
+      "name": "Diane Carhart",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ned Segal",
+      "role": "Board Member"
+    },
+    {
+      "name": "Raymond J. Lane",
+      "role": "Board Member"
+    },
+    {
+      "name": "Bernhard van Lengerich",
+      "role": "Board Member"
+    },
+    {
+      "name": "Biz Stone",
+      "role": "Board Member"
+    },
+    {
+      "name": "Don Thompson",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Ethan Brown"
+    }
+  ],
+  "products": [
+    {
+      "name": "plant-based meat analogue"
+    }
+  ],
   "countries": []
 }

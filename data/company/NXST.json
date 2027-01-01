@@ -1,19 +1,43 @@
 {
   "ticker": "NXST",
-  "qid": "Q7070744",
-  "fetchedAt": "2026-10-04T21:39:25.784141Z",
+  "qid": "Q7020906",
+  "fetchedAt": "2027-01-01T10:10:53.737372Z",
   "source": "wikidata",
-  "name": "NxStage",
-  "description": "company in Lawrence, United States",
-  "website": "https://www.nxstage.com",
-  "isin": null,
-  "inception": "1998-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": "Lawrence",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001142417",
+  "name": "Nexstar Media Group",
+  "description": "American media company",
+  "website": "https://www.nexstar.tv/",
+  "isin": "US65336K1034",
+  "inception": "1996-06-17",
+  "employees": 4527,
+  "industry": "broadcasting",
+  "headquarters": "Irving",
   "executives": [],
   "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "founders": [
+    {
+      "name": "Perry A. Sook"
+    }
+  ],
+  "products": [
+    {
+      "name": "radio"
+    },
+    {
+      "name": "television station"
+    },
+    {
+      "name": "television production"
+    },
+    {
+      "name": "television"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

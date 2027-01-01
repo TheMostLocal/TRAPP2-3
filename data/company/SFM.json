@@ -1,24 +1,26 @@
 {
   "ticker": "SFM",
-  "qid": "Q913672",
-  "fetchedAt": "2026-10-04T21:47:02.181601Z",
+  "qid": "Q7581369",
+  "fetchedAt": "2027-01-01T10:11:53.281965Z",
   "source": "wikidata",
-  "name": "San Francisco Museum of Modern Art",
-  "description": "modern art museum in San Francisco, California, USA",
-  "website": "https://www.sfmoma.org",
-  "isin": null,
-  "inception": "1935-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001575515",
+  "name": "Sprouts Farmers Market",
+  "description": "American supermarket chain headquartered in Phoenix, Arizona",
+  "website": "https://www.sprouts.com/",
+  "isin": "US85208M1027",
+  "inception": "2002-07-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "San Francisco",
-  "executives": [
-    {
-      "name": "Robert J. Fisher",
-      "role": "Chairperson"
-    }
-  ],
+  "industry": "grocery store",
+  "headquarters": "Phoenix",
+  "executives": [],
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

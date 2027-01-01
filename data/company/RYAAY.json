@@ -1,8 +1,11 @@
 {
   "ticker": "RYAAY",
   "qid": "Q170614",
-  "fetchedAt": "2026-10-04T21:45:30.513518Z",
+  "fetchedAt": "2027-01-01T10:15:46.843539Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001038683",
   "name": "Ryanair",
   "description": "low-cost airline of Ireland",
   "website": "https://www.ryanair.com/",
@@ -15,14 +18,6 @@
     {
       "name": "Eddie Wilson",
       "role": "Chief Executive Officer"
-    },
-    {
-      "name": "David Bonderman",
-      "role": "Chairperson"
-    },
-    {
-      "name": "Tony Ryan",
-      "role": "Chairperson"
     }
   ],
   "board": [],

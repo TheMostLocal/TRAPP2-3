@@ -1,26 +1,34 @@
 {
   "ticker": "ZIM",
-  "qid": "Q2630674",
-  "fetchedAt": "2026-10-04T21:54:47.902252Z",
+  "qid": "Q203386",
+  "fetchedAt": "2027-01-01T10:12:47.080541Z",
   "source": "wikidata",
-  "name": "Malyshev Factory",
-  "description": "heavy equipment and defense manufacturer in Kharkiv, Ukraine",
-  "website": "http://www.malyshevplant.com/",
-  "isin": null,
-  "inception": "1895-01-01",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001654126",
+  "name": "Zim Integrated Shipping Services Ltd",
+  "description": "Israeli Shipping company",
+  "website": "http://www.zim.com/",
+  "isin": "IL0065100930",
+  "inception": "1945-06-07",
   "employees": null,
-  "industry": "weapons industry",
-  "headquarters": "Kharkiv",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [
+  "industry": "water transport",
+  "headquarters": "Haifa",
+  "executives": [
     {
-      "name": "diesel engine"
-    },
-    {
-      "name": "tank"
+      "name": "Eliyahu Glickman",
+      "role": "Chief Executive Officer"
     }
   ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Histadrut"
+    },
+    {
+      "name": "Jewish Agency for Israel"
+    }
+  ],
+  "products": [],
   "countries": []
 }

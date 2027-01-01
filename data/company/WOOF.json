@@ -1,19 +1,13 @@
 {
   "ticker": "WOOF",
-  "qid": "Q7906620",
-  "fetchedAt": "2026-10-04T21:52:08.445508Z",
+  "fetchedAt": "2027-01-01T10:12:42.419781Z",
   "source": "wikidata",
-  "name": "VCA Animal Hospitals",
-  "description": "veterinary clinic chain in the United States",
-  "website": "https://vcahospitals.com",
-  "isin": null,
-  "inception": "1986-01-01",
-  "employees": null,
-  "industry": "veterinary medicine",
-  "headquarters": "Los Angeles",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q7906620",
+    "name": "VCA Animal Hospitals",
+    "how": "listing",
+    "why": "another name ('VCA Animal Hospitals' for 'Petco Health and Wellness Company, Inc.')"
+  }
 }

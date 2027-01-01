@@ -1,8 +1,11 @@
 {
   "ticker": "BIRK",
   "qid": "Q648458",
-  "fetchedAt": "2026-12-01T20:14:14.985478Z",
+  "fetchedAt": "2027-01-01T10:13:19.042250Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001977102",
   "name": "Birkenstock",
   "description": "German shoe manufacturer",
   "website": "https://www.birkenstock.com/",
@@ -15,10 +18,6 @@
     {
       "name": "Oliver Reichert",
       "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Karl Birkenstock",
-      "role": "Chief Executive Officer"
     }
   ],
   "board": [],
@@ -28,5 +27,9 @@
       "name": "footwear"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
 }

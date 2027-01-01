@@ -1,26 +1,35 @@
 {
   "ticker": "MGM",
-  "qid": "Q179200",
-  "fetchedAt": "2026-10-04T21:35:23.137330Z",
+  "qid": "Q568532",
+  "fetchedAt": "2027-01-01T10:09:58.739067Z",
   "source": "wikidata",
-  "name": "Metro-Goldwyn-Mayer",
-  "description": "American film and television and distribution company",
-  "website": "https://mgm.com/",
-  "isin": null,
-  "inception": "1924-04-17",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000789570",
+  "name": "MGM Resorts International",
+  "description": "American multinational hotel, sports and entertainment company",
+  "website": "http://www.mgmresorts.com/",
+  "isin": "US5529531015",
+  "inception": "2000-05-31",
   "employees": null,
-  "industry": "film production",
-  "headquarters": "Los Angeles",
-  "executives": [],
+  "industry": "hospitality industry",
+  "headquarters": "Las Vegas",
+  "executives": [
+    {
+      "name": "William Hornbuckle",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [
     {
-      "name": "Marcus Loew"
-    },
-    {
-      "name": "Louis B. Mayer"
+      "name": "Kirk Kerkorian"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "name": "casino"
+    }
+  ],
   "countries": []
 }

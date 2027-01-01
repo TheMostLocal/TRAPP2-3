@@ -1,19 +1,31 @@
 {
   "ticker": "CPRI",
-  "qid": "Q96100167",
-  "fetchedAt": "2026-12-01T20:33:43.540804Z",
+  "qid": "Q19572998",
+  "fetchedAt": "2027-01-01T10:06:43.236402Z",
   "source": "wikidata",
-  "name": "Capri Nusa Satu Property",
-  "description": "Indonesian company",
-  "website": "http://www.caprinusa.com",
-  "isin": null,
-  "inception": null,
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001530721",
+  "name": "Capri Holdings",
+  "description": "holdings company that owns several multinational fashion brands",
+  "website": "https://www.capriholdings.com/",
+  "isin": "VGG607541015",
+  "inception": "1981-01-01",
   "employees": null,
-  "industry": "real estate industry",
-  "headquarters": null,
-  "executives": [],
+  "industry": "clothing industry",
+  "headquarters": "Manhattan",
+  "executives": [
+    {
+      "name": "John D. Idol",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Michael Kors"
+    }
+  ],
   "products": [],
   "countries": []
 }

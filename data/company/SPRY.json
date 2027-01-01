@@ -1,7 +1,22 @@
 {
   "ticker": "SPRY",
-  "fetchedAt": "2026-10-04T21:49:02.131564Z",
+  "qid": "Q87556967",
+  "fetchedAt": "2027-01-01T10:18:55.845324Z",
   "source": "wikidata",
-  "_noEntity": true,
-  "name": null
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001671858",
+  "name": "Silverback Therapeutics",
+  "description": "biotech company",
+  "website": "https://silverbacktx.com/",
+  "isin": null,
+  "inception": "2016-01-01",
+  "employees": null,
+  "industry": "biotechnology industry",
+  "headquarters": "Seattle",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
 }

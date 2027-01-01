@@ -1,8 +1,11 @@
 {
   "ticker": "LNG",
   "qid": "Q27926500",
-  "fetchedAt": "2026-10-04T21:33:25.258139Z",
+  "fetchedAt": "2027-01-01T10:14:16.449225Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000003570",
   "name": "Cheniere Energy",
   "description": "American liquified natural gas company",
   "website": "http://www.cheniere.com",

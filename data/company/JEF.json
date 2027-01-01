@@ -1,8 +1,11 @@
 {
   "ticker": "JEF",
   "qid": "Q325789",
-  "fetchedAt": "2026-10-04T19:17:54.027443Z",
+  "fetchedAt": "2027-01-01T10:14:10.427253Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000096223",
   "name": "Jefferies & Company",
   "description": "company",
   "website": "http://www.jefferies.com/",
@@ -10,7 +13,7 @@
   "inception": "1962-01-01",
   "employees": null,
   "industry": "investment",
-  "headquarters": "Frankfurt",
+  "headquarters": "New York City",
   "executives": [
     {
       "name": "Richard B. Handler",

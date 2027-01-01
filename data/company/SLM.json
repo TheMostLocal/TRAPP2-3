@@ -1,23 +1,22 @@
 {
   "ticker": "SLM",
-  "qid": "Q669606",
-  "fetchedAt": "2026-10-04T21:47:39.342071Z",
+  "qid": "Q130318284",
+  "fetchedAt": "2027-01-01T10:11:57.207517Z",
   "source": "wikidata",
-  "name": "Swiss Locomotive and Machine Works",
-  "description": "Swiss railway equipment manufacturer",
-  "website": null,
-  "isin": null,
-  "inception": "1871-01-01",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001032033",
+  "name": "Q130318284",
+  "description": null,
+  "website": "https://www.salliemae.com/",
+  "isin": "US78442P1066",
+  "inception": "1972-01-01",
   "employees": null,
-  "industry": "vehicle construction",
-  "headquarters": "Winterthur",
+  "industry": null,
+  "headquarters": "Newark",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Charles Brown"
-    }
-  ],
+  "founders": [],
   "products": [],
   "countries": []
 }

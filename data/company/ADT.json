@@ -1,8 +1,11 @@
 {
   "ticker": "ADT",
   "qid": "Q290680",
-  "fetchedAt": "2026-12-01T19:52:01.417376Z",
+  "fetchedAt": "2027-01-01T10:12:59.694149Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001703056",
   "name": "ADT Inc.",
   "description": "American security systems firm",
   "website": "https://www.adt.com",

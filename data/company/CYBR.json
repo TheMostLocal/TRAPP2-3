@@ -1,19 +1,13 @@
 {
   "ticker": "CYBR",
-  "qid": "Q138757247",
-  "fetchedAt": "2026-12-01T20:36:11.544226Z",
+  "fetchedAt": "2027-01-01T10:06:49.285753Z",
   "source": "wikidata",
-  "name": "Q138757247",
-  "description": "Indonesian company",
-  "website": null,
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q138757247",
+    "name": "Q138757247",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

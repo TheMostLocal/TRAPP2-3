@@ -1,19 +1,13 @@
 {
   "ticker": "PCT",
-  "qid": "Q141253174",
-  "fetchedAt": "2026-10-04T21:41:14.466797Z",
+  "fetchedAt": "2027-01-01T10:11:09.247465Z",
   "source": "wikidata",
-  "name": "Global Pacific Shipping JSC",
-  "description": "Vietnamese joint-stock company",
-  "website": null,
-  "isin": "VN000000PCT8",
-  "inception": null,
-  "employees": null,
-  "industry": "transportation and storage",
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q141253174",
+    "name": "Global Pacific Shipping JSC",
+    "how": "listing",
+    "why": "a company of vietnam; the listing's is united states"
+  }
 }

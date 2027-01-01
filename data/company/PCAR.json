@@ -1,19 +1,30 @@
 {
   "ticker": "PCAR",
-  "qid": "Q96100540",
-  "fetchedAt": "2026-10-04T21:40:59.277199Z",
+  "qid": "Q1477661",
+  "fetchedAt": "2027-01-01T10:11:06.631618Z",
   "source": "wikidata",
-  "name": "Prima Cakrawala Abadi",
-  "description": "Indonesian company",
-  "website": "http://www.pcafoods.com",
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": "consumer goods industry",
-  "headquarters": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000075362",
+  "name": "PACCAR",
+  "description": "American company",
+  "website": "http://www.paccar.com/",
+  "isin": "US6937181088",
+  "inception": "1905-01-01",
+  "employees": 22800,
+  "industry": "automotive industry",
+  "headquarters": "Bellevue",
   "executives": [],
   "board": [],
-  "founders": [],
-  "products": [],
+  "founders": [
+    {
+      "name": "William Pigott"
+    }
+  ],
+  "products": [
+    {
+      "name": "truck"
+    }
+  ],
   "countries": []
 }

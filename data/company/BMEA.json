@@ -1,19 +1,7 @@
 {
   "ticker": "BMEA",
-  "qid": "Q1967977",
-  "fetchedAt": "2026-12-01T20:17:26.981915Z",
+  "fetchedAt": "2027-01-01T10:06:05.641742Z",
   "source": "wikidata",
-  "name": "National Academy of Sciences of Belarus",
-  "description": "national academy of Belarus",
-  "website": "https://nasb.gov.by/rus/about/glavnaya/",
-  "isin": null,
-  "inception": "1929-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": "Minsk",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null
 }

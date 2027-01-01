@@ -1,19 +1,26 @@
 {
   "ticker": "SCCO",
-  "qid": "Q12518092",
-  "fetchedAt": "2026-10-04T21:46:58.257384Z",
+  "qid": "Q7569806",
+  "fetchedAt": "2027-01-01T10:11:51.499424Z",
   "source": "wikidata",
-  "name": "Supreme Cable Manufacturing Corporation",
-  "description": "Indonesian company",
-  "website": "https://www.sucaco.com/",
-  "isin": null,
-  "inception": "1970-11-09",
-  "employees": 824,
-  "industry": "cable industry",
-  "headquarters": "Central Jakarta",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001001838",
+  "name": "Southern Copper Corporation",
+  "description": "mining company",
+  "website": "http://www.southerncoppercorp.com",
+  "isin": "US84265V1052",
+  "inception": "1952-01-01",
+  "employees": null,
+  "industry": "mining",
+  "headquarters": "Phoenix",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "chalcopyrite"
+    }
+  ],
   "countries": []
 }

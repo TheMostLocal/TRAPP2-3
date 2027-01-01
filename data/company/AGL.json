@@ -1,19 +1,13 @@
 {
   "ticker": "AGL",
-  "qid": "Q292374",
-  "fetchedAt": "2026-12-01T19:57:33.650269Z",
+  "fetchedAt": "2027-01-01T10:05:27.820387Z",
   "source": "wikidata",
-  "name": "AGL Energy",
-  "description": "Australian energy utilities company",
-  "website": "https://www.agl.com.au/",
-  "isin": "AU000000AGK9",
-  "inception": "2006-01-01",
-  "employees": null,
-  "industry": "electric power industry",
-  "headquarters": "Sydney",
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q292374",
+    "name": "AGL Energy",
+    "how": "ticker",
+    "why": "a company of australia; the listing's is united states"
+  }
 }

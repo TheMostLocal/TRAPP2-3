@@ -1,19 +1,71 @@
 {
   "ticker": "MT",
-  "qid": "Q1784748",
-  "fetchedAt": "2026-10-04T21:36:22.171506Z",
+  "qid": "Q27893",
+  "fetchedAt": "2027-01-01T10:10:12.067427Z",
   "source": "wikidata",
-  "name": "Q1784748",
-  "description": "public university located in Murfreesboro, Tennessee, United States",
-  "website": "https://www.mtsu.edu/",
-  "isin": null,
-  "inception": "1911-09-11",
-  "employees": 2189,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001243429",
+  "name": "ArcelorMittal",
+  "description": "multinational steel manufacturing corporation",
+  "website": "https://corporate.arcelormittal.com/",
+  "isin": "LU1598757687",
+  "inception": "2006-01-01",
+  "employees": 125416,
+  "industry": "iron and steel industry",
+  "headquarters": "Luxembourg",
+  "executives": [
+    {
+      "name": "Aditya Mittal",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Lakshmi Mittal",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [
+    {
+      "name": "Jeannot Kreck\u00e9",
+      "role": "Board Member"
+    },
+    {
+      "name": "Bruno Lafont",
+      "role": "Board Member"
+    },
+    {
+      "name": "Karel De Gucht",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Lakshmi Mittal"
+    }
+  ],
+  "products": [
+    {
+      "name": "high speed steel"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    },
+    {
+      "name": "metropolitan France"
+    },
+    {
+      "name": "Kingdom of the Netherlands"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Spain"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
 }

@@ -1,8 +1,11 @@
 {
   "ticker": "ALLY",
   "qid": "Q2032800",
-  "fetchedAt": "2026-12-01T19:58:41.663967Z",
+  "fetchedAt": "2027-01-01T10:13:04.125621Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000040729",
   "name": "Ally Financial",
   "description": "American financial services company",
   "website": "https://www.ally.com/",

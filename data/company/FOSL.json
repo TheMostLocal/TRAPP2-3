@@ -1,8 +1,11 @@
 {
   "ticker": "FOSL",
   "qid": "Q356212",
-  "fetchedAt": "2026-10-04T19:03:18.682118Z",
+  "fetchedAt": "2027-01-01T10:13:47.798268Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000883569",
   "name": "Fossil",
   "description": "American designer and manufacturer of accessories",
   "website": "https://www.fossil.com/",
@@ -23,5 +26,9 @@
       "name": "watch"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
 }

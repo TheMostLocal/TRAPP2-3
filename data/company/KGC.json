@@ -1,19 +1,30 @@
 {
   "ticker": "KGC",
-  "qid": "Q20612532",
-  "fetchedAt": "2026-10-04T19:19:18.056676Z",
+  "qid": "Q546880",
+  "fetchedAt": "2027-01-01T10:09:42.562946Z",
   "source": "wikidata",
-  "name": "Khulna Government College",
-  "description": "Govt. College in Khulna, Bangladesh",
-  "website": "https://www.khlgcedubd.org",
-  "isin": null,
-  "inception": "1968-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000701818",
+  "name": "Kinross Gold",
+  "description": "company",
+  "website": "http://www.kinross.com",
+  "isin": "CA4969024047",
+  "inception": "1993-01-01",
+  "employees": 9300,
+  "industry": "mining",
+  "headquarters": "Toronto",
   "executives": [],
   "board": [],
-  "founders": [],
-  "products": [],
+  "founders": [
+    {
+      "name": "Robert Buchan"
+    }
+  ],
+  "products": [
+    {
+      "name": "gold"
+    }
+  ],
   "countries": []
 }

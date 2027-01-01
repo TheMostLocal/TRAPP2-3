@@ -1,8 +1,11 @@
 {
   "ticker": "GRPN",
   "qid": "Q852787",
-  "fetchedAt": "2026-10-04T19:09:07.492497Z",
+  "fetchedAt": "2027-01-01T10:13:53.764359Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001490281",
   "name": "Groupon",
   "description": "American worldwide e-commerce marketplace",
   "website": "http://www.groupon.com/",

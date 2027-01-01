@@ -1,23 +1,13 @@
 {
   "ticker": "HAYN",
-  "qid": "Q1591976",
-  "fetchedAt": "2026-10-04T19:10:36.901769Z",
+  "fetchedAt": "2027-01-01T10:09:10.305095Z",
   "source": "wikidata",
-  "name": "Haynes International",
-  "description": "producer of corrosion-resistant and high-temperature alloys",
-  "website": "http://www.haynesintl.com/",
-  "isin": "US4208772016",
-  "inception": "1912-01-01",
-  "employees": null,
-  "industry": "metal",
-  "headquarters": "Kokomo",
-  "executives": [],
-  "board": [],
-  "founders": [
-    {
-      "name": "Elwood Haynes"
-    }
-  ],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q1591976",
+    "name": "Haynes International",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

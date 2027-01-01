@@ -1,8 +1,11 @@
 {
   "ticker": "BRKR",
   "qid": "Q431454",
-  "fetchedAt": "2026-12-01T20:18:03.670460Z",
+  "fetchedAt": "2027-01-01T10:13:23.404005Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001109354",
   "name": "Bruker",
   "description": "American company",
   "website": "http://www.bruker.com",

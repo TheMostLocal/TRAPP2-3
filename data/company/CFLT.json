@@ -1,19 +1,13 @@
 {
   "ticker": "CFLT",
-  "qid": "Q140934370",
-  "fetchedAt": "2026-12-01T20:23:22.104927Z",
+  "fetchedAt": "2027-01-01T10:06:20.199408Z",
   "source": "wikidata",
-  "name": "Canadian Forces Logistics Training Centre",
-  "description": "Canadian military unit",
-  "website": "https://www.canada.ca/en/department-national-defence/services/benefits-military/education-training/establishments/canadian-forces-logistics-training-centre.html",
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q94758727",
+    "name": "Confluent Inc.",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

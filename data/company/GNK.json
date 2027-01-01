@@ -1,27 +1,13 @@
 {
   "ticker": "GNK",
-  "qid": "Q5564162",
-  "fetchedAt": "2026-10-04T19:06:51.901897Z",
+  "fetchedAt": "2027-01-01T10:08:01.303207Z",
   "source": "wikidata",
-  "name": "Greene King",
-  "description": "British brewery and pub retailer",
-  "website": "https://www.greeneking.co.uk/",
-  "isin": null,
-  "inception": "1799-01-01",
-  "employees": null,
-  "industry": "food and tobacco industry",
-  "headquarters": "Bury St Edmunds",
-  "executives": [],
-  "board": [],
-  "founders": [
-    {
-      "name": "Benjamin Greene"
-    }
-  ],
-  "products": [
-    {
-      "name": "beer"
-    }
-  ],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q5564162",
+    "name": "Greene King",
+    "how": "listing",
+    "why": "a company of united kingdom; the listing's is united states"
+  }
 }

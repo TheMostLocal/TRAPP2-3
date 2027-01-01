@@ -1,8 +1,11 @@
 {
   "ticker": "DEO",
   "qid": "Q161140",
-  "fetchedAt": "2026-10-04T18:52:53.303221Z",
+  "fetchedAt": "2027-01-01T10:13:29.517258Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000835403",
   "name": "Diageo",
   "description": "multinational alcoholic beverages company",
   "website": "http://www.diageo.com",

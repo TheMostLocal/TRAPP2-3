@@ -1,19 +1,26 @@
 {
   "ticker": "KOSS",
-  "qid": "Q20088996",
-  "fetchedAt": "2026-10-04T21:31:30.864804Z",
+  "qid": "Q1672602",
+  "fetchedAt": "2027-01-01T10:09:44.677195Z",
   "source": "wikidata",
-  "name": "Konongo Odumase Senior High School",
-  "description": "a coeducational second cycle institution at Konongo, Ashanti Region in Ghana",
-  "website": null,
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000056701",
+  "name": "Koss Corporation",
+  "description": "American company",
+  "website": "http://www.koss.com/",
   "isin": null,
-  "inception": "1953-02-23",
+  "inception": "1953-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "Odumase",
+  "industry": "electronics",
+  "headquarters": "Milwaukee",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "headphone"
+    }
+  ],
   "countries": []
 }

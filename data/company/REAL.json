@@ -1,23 +1,22 @@
 {
   "ticker": "REAL",
-  "qid": "Q1322403",
-  "fetchedAt": "2026-10-04T21:44:30.766833Z",
+  "qid": "Q65090792",
+  "fetchedAt": "2027-01-01T10:11:31.120200Z",
   "source": "wikidata",
-  "name": "Royal Academy of Fine Arts of San Fernando",
-  "description": "Spanish art school, museum and gallery in Madrid, Spain",
-  "website": "http://www.realacademiabellasartessanfernando.com/",
-  "isin": null,
-  "inception": "1752-04-12",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001573221",
+  "name": "The RealReal",
+  "description": "American consignment company",
+  "website": "http://www.therealreal.com/",
+  "isin": "US88339P1012",
+  "inception": "2011-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "Palace of Goyeneche",
+  "industry": "Recommerce",
+  "headquarters": "Tiburon",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Ferdinand VI of Spain"
-    }
-  ],
+  "founders": [],
   "products": [],
   "countries": []
 }

@@ -1,8 +1,11 @@
 {
   "ticker": "JACK",
   "qid": "Q1538507",
-  "fetchedAt": "2026-10-04T19:17:08.857656Z",
+  "fetchedAt": "2027-01-01T10:14:04.321783Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000807882",
   "name": "Jack in the Box",
   "description": "American fast-food restaurant chain",
   "website": "https://www.jackinthebox.com",
@@ -23,5 +26,9 @@
       "name": "hamburger"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

@@ -1,21 +1,24 @@
 {
   "ticker": "IDT",
-  "qid": "Q2796478",
-  "fetchedAt": "2026-10-04T19:15:24.640529Z",
+  "qid": "Q1925384",
+  "fetchedAt": "2027-01-01T10:09:22.953417Z",
   "source": "wikidata",
-  "name": "IDTV",
-  "description": "Dutch film and television production company",
-  "website": "http://www.idtv.nl",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001005731",
+  "name": "IDT Corporation",
+  "description": "American telecommunications company",
+  "website": "https://idtenergy.com/",
   "isin": null,
-  "inception": "1977-01-01",
+  "inception": "1990-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": "Amsterdam",
+  "industry": "telecommunications",
+  "headquarters": "Newark",
   "executives": [],
   "board": [],
   "founders": [
     {
-      "name": "Harry de Winter"
+      "name": "Howard Jonas"
     }
   ],
   "products": [],

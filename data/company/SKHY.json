@@ -1,0 +1,30 @@
+{
+  "ticker": "SKHY",
+  "qid": "Q370719",
+  "fetchedAt": "2027-01-01T10:19:23.460277Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0002120882",
+  "name": "SK Hynix",
+  "description": "South Korean memory semiconductor supplier",
+  "website": "https://www.skhynix.com/",
+  "isin": "KR7000660001",
+  "inception": "1983-01-01",
+  "employees": 17130,
+  "industry": "semiconductor industry in South Korea",
+  "headquarters": "Icheon",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Jeong Ju-yung"
+    }
+  ],
+  "products": [
+    {
+      "name": "computer memory"
+    }
+  ],
+  "countries": []
+}

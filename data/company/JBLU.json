@@ -1,8 +1,11 @@
 {
   "ticker": "JBLU",
   "qid": "Q161086",
-  "fetchedAt": "2026-10-04T19:17:22.258860Z",
+  "fetchedAt": "2027-01-01T10:14:06.367778Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001158463",
   "name": "JetBlue Airways",
   "description": "airline from the United States",
   "website": "https://www.jetblue.com/",

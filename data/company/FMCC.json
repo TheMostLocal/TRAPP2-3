@@ -1,7 +1,88 @@
 {
   "ticker": "FMCC",
-  "fetchedAt": "2026-10-04T18:57:17.889425Z",
+  "qid": "Q935969",
+  "fetchedAt": "2027-01-01T10:17:12.679968Z",
   "source": "wikidata",
-  "_noEntity": true,
-  "name": null
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001026214",
+  "name": "Freddie Mac",
+  "description": "American government-sponsored enterprise",
+  "website": "http://www.freddiemac.com",
+  "isin": "US3134003017",
+  "inception": "1970-01-01",
+  "employees": 4957,
+  "industry": "financial services",
+  "headquarters": "McLean",
+  "executives": [
+    {
+      "name": "Donald H. Layton",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [
+    {
+      "name": "Chris Herbert",
+      "role": "Board Member"
+    },
+    {
+      "name": "Allan Merrill",
+      "role": "Board Member"
+    },
+    {
+      "name": "Luke Hayden",
+      "role": "Board Member"
+    },
+    {
+      "name": "Aleem Gillani",
+      "role": "Board Member"
+    },
+    {
+      "name": "Grace Huebscher",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kathleen Casey",
+      "role": "Board Member"
+    },
+    {
+      "name": "Sy Naqvi",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mark Bloom",
+      "role": "Board Member"
+    },
+    {
+      "name": "Lance Drummond",
+      "role": "Board Member"
+    },
+    {
+      "name": "Michael DeVito",
+      "role": "Board Member"
+    },
+    {
+      "name": "Alberto Musalem",
+      "role": "Board Member"
+    },
+    {
+      "name": "Sara Mathew",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kevin Chavers",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mark B. Grier",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [],
+  "products": [
+    {
+      "name": "mortgage loan"
+    }
+  ],
+  "countries": []
 }

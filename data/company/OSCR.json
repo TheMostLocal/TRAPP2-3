@@ -1,8 +1,11 @@
 {
   "ticker": "OSCR",
   "qid": "Q24204297",
-  "fetchedAt": "2026-10-04T21:40:13.240213Z",
+  "fetchedAt": "2027-01-01T10:14:45.890906Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001568651",
   "name": "Oscar Health",
   "description": "U.S. health insurance company",
   "website": "https://www.hioscar.com",

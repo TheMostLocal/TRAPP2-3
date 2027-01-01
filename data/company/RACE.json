@@ -1,28 +1,33 @@
 {
   "ticker": "RACE",
-  "qid": "Q427318",
-  "fetchedAt": "2026-10-04T21:43:25.234089Z",
+  "qid": "Q22243729",
+  "fetchedAt": "2027-01-01T10:11:23.948995Z",
   "source": "wikidata",
-  "name": "Royal Academy of Exact, Physical and Natural Sciences",
-  "description": "academy of sciences of Spain",
-  "website": "https://rac.es/",
-  "isin": null,
-  "inception": "1847-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001648416",
+  "name": "Q22243729",
+  "description": "Dutch holding company that controls Ferrari",
+  "website": "https://corporate.ferrari.com/",
+  "isin": "NL0011509302",
+  "inception": "2013-05-24",
   "employees": null,
-  "industry": null,
-  "headquarters": "Real Academia de Ciencias Exactas, F\u00edsicas y Naturales building",
-  "executives": [
-    {
-      "name": "Jes\u00fas Mar\u00eda Sanz-Serna",
-      "role": "Chairperson"
-    }
-  ],
+  "industry": "automotive industry",
+  "headquarters": "Maranello",
+  "executives": [],
   "board": [],
   "founders": [
     {
-      "name": "Isabella II of Spain"
+      "name": "Fiat S.p.A."
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "name": "supercar"
+    },
+    {
+      "name": "sports car"
+    }
+  ],
   "countries": []
 }

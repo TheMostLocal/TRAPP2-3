@@ -1,38 +1,22 @@
 {
   "ticker": "MAGN",
-  "qid": "Q1884500",
-  "fetchedAt": "2026-10-04T21:34:51.846902Z",
+  "qid": "Q726654",
+  "fetchedAt": "2027-01-01T10:09:52.097408Z",
   "source": "wikidata",
-  "name": "Magnitogorsk Iron and Steel Works",
-  "description": "one of Russia's largest steel companies",
-  "website": "http://www.mmk.ru/",
-  "isin": "RU0009084396",
-  "inception": "1932-01-31",
-  "employees": 18600,
-  "industry": "iron and steel industry",
-  "headquarters": "Magnitogorsk",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000041719",
+  "name": "Glatfelter",
+  "description": "company",
+  "website": "https://www.glatfelter.com",
+  "isin": "US3773161043",
+  "inception": "1864-01-01",
+  "employees": null,
+  "industry": "pulp and paper industry",
+  "headquarters": "Charlotte",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [
-    {
-      "name": "m\u00f6ller"
-    },
-    {
-      "name": "roll bender"
-    },
-    {
-      "name": "cast iron"
-    },
-    {
-      "name": "iron ore"
-    },
-    {
-      "name": "iron"
-    },
-    {
-      "name": "steel"
-    }
-  ],
+  "products": [],
   "countries": []
 }

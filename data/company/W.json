@@ -1,26 +1,22 @@
 {
   "ticker": "W",
-  "qid": "Q565",
-  "fetchedAt": "2026-10-04T21:51:26.338495Z",
+  "qid": "Q3540193",
+  "fetchedAt": "2027-01-01T10:12:37.444051Z",
   "source": "wikidata",
-  "name": "Wikimedia Commons",
-  "description": "online repository of free-use image, audio, and other media files",
-  "website": "https://commons.wikimedia.org/",
-  "isin": null,
-  "inception": "2004-09-07",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001616707",
+  "name": "Wayfair",
+  "description": "American e-commerce company",
+  "website": "https://www.wayfair.com/",
+  "isin": "US94419L1017",
+  "inception": "2002-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": null,
+  "industry": "e-commerce",
+  "headquarters": "Boston",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Erik M\u00f6ller"
-    },
-    {
-      "name": "Jimmy Wales"
-    }
-  ],
+  "founders": [],
   "products": [],
   "countries": []
 }

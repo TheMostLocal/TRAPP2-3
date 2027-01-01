@@ -1,8 +1,11 @@
 {
   "ticker": "SPCX",
   "qid": "Q193701",
-  "fetchedAt": "2026-10-04T21:48:27.270587Z",
+  "fetchedAt": "2027-01-01T10:15:56.385433Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001181412",
   "name": "SpaceX",
   "description": "American spaceflight and AI company",
   "website": "https://spacex.com",
@@ -19,19 +22,15 @@
   ],
   "board": [
     {
-      "name": "Steve Jurvetson",
-      "role": "Board Member"
-    },
-    {
       "name": "Luke Nosek",
       "role": "Board Member"
     },
     {
-      "name": "Gwynne Shotwell",
+      "name": "Steve Jurvetson",
       "role": "Board Member"
     },
     {
-      "name": "Bret Johnsen",
+      "name": "Gwynne Shotwell",
       "role": "Board Member"
     },
     {
@@ -40,6 +39,10 @@
     },
     {
       "name": "Ira Ehrenpreis",
+      "role": "Board Member"
+    },
+    {
+      "name": "Bret Johnsen",
       "role": "Board Member"
     },
     {
@@ -84,5 +87,9 @@
       "name": "SuperDraco"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

@@ -1,19 +1,34 @@
 {
   "ticker": "CLF",
-  "qid": "Q108940005",
-  "fetchedAt": "2026-12-01T20:31:22.918630Z",
+  "qid": "Q5133094",
+  "fetchedAt": "2027-01-01T10:06:24.911231Z",
   "source": "wikidata",
-  "name": "Centreline Air Charter Ltd",
-  "description": "small charter airline in the United Kingdom, specialising in business jets; dormant subsidy of Centreline AV Ltd",
-  "website": "https://www.Centreline.aero",
-  "isin": null,
-  "inception": "2000-01-19",
-  "employees": null,
-  "industry": "air transport",
-  "headquarters": "Bristol Airport",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000764065",
+  "name": "Cleveland-Cliffs",
+  "description": "American steelmaking company",
+  "website": "http://www.clevelandcliffs.com/",
+  "isin": "US18683K1016",
+  "inception": "1846-01-01",
+  "employees": 30000,
+  "industry": "iron and steel industry",
+  "headquarters": "Cleveland",
   "executives": [],
   "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "founders": [
+    {
+      "name": "Samuel Mather"
+    }
+  ],
+  "products": [
+    {
+      "name": "steel"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

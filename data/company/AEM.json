@@ -1,8 +1,11 @@
 {
   "ticker": "AEM",
   "qid": "Q38676",
-  "fetchedAt": "2026-12-01T19:57:21.379219Z",
+  "fetchedAt": "2027-01-01T10:13:02.185265Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000002809",
   "name": "Agnico Eagle Mines",
   "description": "Canadian gold producer",
   "website": "http://www.agnico-eagle.com/",

@@ -1,8 +1,11 @@
 {
   "ticker": "TRUP",
   "qid": "Q7848008",
-  "fetchedAt": "2026-10-04T21:49:52.159456Z",
+  "fetchedAt": "2027-01-01T10:15:58.250094Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001371285",
   "name": "Trupanion",
   "description": "American pet insurance provider",
   "website": "http://trupanion.com/",

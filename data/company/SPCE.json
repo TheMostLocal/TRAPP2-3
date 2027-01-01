@@ -1,8 +1,11 @@
 {
   "ticker": "SPCE",
   "qid": "Q373225",
-  "fetchedAt": "2026-10-04T21:48:20.973391Z",
+  "fetchedAt": "2027-01-01T10:15:53.621752Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001706946",
   "name": "Virgin Galactic",
   "description": "American spaceflight company",
   "website": "https://www.virgingalactic.com/",

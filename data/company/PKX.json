@@ -1,8 +1,11 @@
 {
   "ticker": "PKX",
   "qid": "Q483946",
-  "fetchedAt": "2026-10-04T21:42:23.339275Z",
+  "fetchedAt": "2027-01-01T10:14:52.746338Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000889132",
   "name": "POSCO",
   "description": "company, from Pohang, South Korea; with New York Exchange -listed share (PKX)",
   "website": "http://www.posco.com",

@@ -1,19 +1,26 @@
 {
   "ticker": "AWK",
-  "qid": "Q320642",
-  "fetchedAt": "2026-12-01T20:05:19.764292Z",
+  "qid": "Q467238",
+  "fetchedAt": "2027-01-01T10:05:51.421380Z",
   "source": "wikidata",
-  "name": "North Rhine-Westphalia Academy for Sciences and Arts",
-  "description": "academy of sciences",
-  "website": "https://www.awk.nrw/",
-  "isin": null,
-  "inception": "1993-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001410636",
+  "name": "American Water Works",
+  "description": "company",
+  "website": "http://www.amwater.com/",
+  "isin": "US0304201033",
+  "inception": "1886-01-01",
   "employees": null,
-  "industry": null,
-  "headquarters": null,
+  "industry": "public utility",
+  "headquarters": "Camden",
   "executives": [],
   "board": [],
   "founders": [],
-  "products": [],
+  "products": [
+    {
+      "name": "water"
+    }
+  ],
   "countries": []
 }

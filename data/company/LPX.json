@@ -1,8 +1,11 @@
 {
   "ticker": "LPX",
   "qid": "Q1872227",
-  "fetchedAt": "2026-10-04T21:33:58.579822Z",
+  "fetchedAt": "2027-01-01T10:14:21.550380Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000060519",
   "name": "Louisiana-Pacific",
   "description": "American building products company",
   "website": "http://lpcorp.com/",

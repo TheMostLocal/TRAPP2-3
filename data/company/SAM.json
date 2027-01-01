@@ -1,8 +1,11 @@
 {
   "ticker": "SAM",
   "qid": "Q894558",
-  "fetchedAt": "2026-10-04T21:45:49.024988Z",
+  "fetchedAt": "2027-01-01T10:15:49.157461Z",
   "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000949870",
   "name": "Boston Beer Company",
   "description": "beer company",
   "website": "http://www.bostonbeer.com/",

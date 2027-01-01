@@ -1,19 +1,13 @@
 {
   "ticker": "AXL",
-  "qid": "Q6142858",
-  "fetchedAt": "2026-12-01T20:05:31.466102Z",
+  "fetchedAt": "2027-01-01T10:05:58.575621Z",
   "source": "wikidata",
-  "name": "AXL",
-  "description": "video game developer",
-  "website": null,
-  "isin": null,
-  "inception": null,
-  "employees": null,
-  "industry": null,
-  "headquarters": null,
-  "executives": [],
-  "board": [],
-  "founders": [],
-  "products": [],
-  "countries": []
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q4743120",
+    "name": "American Axle",
+    "how": "listing",
+    "why": "no book row to check it against"
+  }
 }

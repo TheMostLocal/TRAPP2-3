@@ -1,23 +1,22 @@
 {
   "ticker": "BOOM",
-  "qid": "Q4819798",
-  "fetchedAt": "2026-12-01T20:17:59.317132Z",
+  "qid": "Q5318916",
+  "fetchedAt": "2027-01-01T10:06:09.206250Z",
   "source": "wikidata",
-  "name": "AudioBoom",
-  "description": "podcasting platform",
-  "website": "https://audioboom.com/",
-  "isin": null,
-  "inception": "2009-01-01",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000034067",
+  "name": "Dynamic Materials Corporation",
+  "description": "metalworking business",
+  "website": "https://dmcglobal.com/",
+  "isin": "US23291C1036",
+  "inception": "1971-01-01",
   "employees": null,
   "industry": null,
-  "headquarters": "London",
+  "headquarters": "Broomfield",
   "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Mark Rock"
-    }
-  ],
+  "founders": [],
   "products": [],
   "countries": []
 }

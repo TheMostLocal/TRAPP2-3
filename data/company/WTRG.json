@@ -1,8 +1,11 @@
 {
   "ticker": "WTRG",
   "qid": "Q2894362",
-  "fetchedAt": "2026-10-04T21:52:50.337025Z",
+  "fetchedAt": "2027-01-01T10:16:10.965281Z",
   "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000078128",
   "name": "Essential Utilities",
   "description": "American utility company",
   "website": "http://www.essential.co/",
